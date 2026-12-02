@@ -28,6 +28,10 @@ PACKSHOTS = {
     "SC085": "kallow-face-mask",
     "SC093": "kallow-body-lotion",
     "SC113": "kallow-pink-glow-mist",
+    "HF001": "reishi-gano-rg",
+    "HF003": "ganocelium-gl",
+    "HF031": "spirulina-tablets",
+    "FB007": "morinzhi",
 }
 
 NAVY, PRIMARY, SURFACE, RING = (10, 35, 66), (0, 112, 144), (243, 247, 249), (220, 235, 243)
