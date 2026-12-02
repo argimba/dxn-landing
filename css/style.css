@@ -271,3 +271,26 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
   .hero__media { max-width: 240px; }
   .topbar .btn--small { padding: .55rem .9rem; }
 }
+
+/* Hero reasons */
+.hero__reasons { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: .7rem; }
+.hero__reasons li {
+  position: relative; padding-left: 2.1rem; color: var(--navy); font-weight: 600; font-size: 1.02rem;
+}
+.hero__reasons li::before {
+  content: ""; position: absolute; left: 0; top: .1rem; width: 1.4rem; height: 1.4rem; border-radius: 50%;
+  background: var(--primary) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 70% no-repeat;
+}
+.hero__actions { margin-top: 1.9rem; }
+
+/* About DXN on dark */
+.section--dark .company__copy p:not(.eyebrow) { color: #d9e4ee; }
+.section--dark .company__video figcaption { color: #9fb3c6; }
+.section--dark .company__video video { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .6); }
+.facts { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.facts li { border-top: 2px solid rgba(159, 211, 227, .45); padding-top: .9rem; }
+.facts strong { display: block; color: #fff; font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; }
+.facts span { display: block; color: #b9cbd9; font-size: .88rem; line-height: 1.4; margin-top: .2rem; }
+@media (max-width: 520px) {
+  .facts { grid-template-columns: 1fr; }
+}

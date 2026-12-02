@@ -6,30 +6,66 @@
 const FORM_ENDPOINT = '';
 
 // Registration links. Your sponsor code is built in, so new members are linked to you.
-// Greece and Hungary use your own DXN shop; every other country uses DXN eWorld.
-// When you register your domain on another country's shop, add it here.
+// Greece and Hungary use your own DXN shop (already in Greek / Hungarian);
+// every other country uses DXN eWorld, opened in that country's language.
+// When you register your domain on another country's shop, add it to SHOP_SIGNUP.
 const SPONSOR_CODE = '828474608';
-const REGISTER_LINKS = {
+const SHOP_SIGNUP = {
   GR: 'https://wellness.dxnshop.gr/dxnshop/webphp/signup.php',
   HU: 'https://wellness.dxnshop.hu/dxnshop/webphp/signup.php',
-  DEFAULT: `https://eworld.dxn2u.com/auth/register/distributor/?ref=${SPONSOR_CODE}`,
 };
+const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
+// Country -> eWorld language code
+const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
+const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', 'sk', 'bg', 'fr', 'nl', 'pt', 'tr', 'ar'];
 
 (function () {
   'use strict';
 
-  /* ---------- Register online: pick the right link per country ---------- */
+  /* ---------- Register online: right link and language per country ---------- */
   const regSelect = document.getElementById('reg-country');
   const regGo = document.getElementById('reg-go');
   const regHint = document.getElementById('reg-hint');
   if (regSelect && regGo) {
+    const browserLangs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'])
+      .map((l) => String(l));
+
+    // Visitor's browser language -> eWorld language (fallback English)
+    const browserEworldLang = () => {
+      for (const l of browserLangs) {
+        const base = l.split('-')[0].toLowerCase();
+        if (base === 'es') return 'es-ES';
+        if (EWORLD_LANGS.includes(base)) return base;
+      }
+      return 'en';
+    };
+
+    // Preselect the country from the browser language (el-CY -> Cyprus, de -> Germany, ...)
+    const guessCountry = () => {
+      for (const l of browserLangs) {
+        const [lang, region] = l.toLowerCase().split('-');
+        if (lang === 'el') return region === 'cy' ? 'CY' : 'GR';
+        const map = { de: 'DE', es: 'ES', it: 'IT', pl: 'PL', hu: 'HU', ro: 'RO', cs: 'CZ' };
+        if (map[lang]) return map[lang];
+      }
+      return '';
+    };
+
+    const linkFor = (c) => {
+      if (SHOP_SIGNUP[c]) return SHOP_SIGNUP[c];
+      const lang = COUNTRY_LANG[c] || browserEworldLang();
+      return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
+    };
+
     const update = () => {
       const c = regSelect.value;
-      regGo.href = REGISTER_LINKS[c] || REGISTER_LINKS.DEFAULT;
-      regHint.textContent = (c === 'GR' || c === 'HU')
-        ? "Opens my official DXN shop for your country. I'm already filled in as your sponsor."
-        : `Opens DXN eWorld, DXN's official registration site. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
+      regGo.href = linkFor(c);
+      regHint.textContent = SHOP_SIGNUP[c]
+        ? "Opens my official DXN shop for your country, in your language. I'm already filled in as your sponsor."
+        : `Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
     };
+
+    if (!regSelect.value) regSelect.value = guessCountry();
     regSelect.addEventListener('change', update);
     document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
     update();
