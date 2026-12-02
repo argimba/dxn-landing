@@ -84,6 +84,21 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
       });
     }
 
+    const sound = video.parentElement.querySelector('.video-sound');
+    if (sound) {
+      sound.hidden = false;
+      sound.addEventListener('click', () => {
+        video.muted = !video.muted;
+        sound.textContent = video.muted ? 'Sound on' : 'Sound off';
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        if (!video.muted) {
+          userPaused = false;
+          if (video.paused) video.currentTime = 0;
+          video.play().catch(() => {});
+        }
+      });
+    }
+
     if ('IntersectionObserver' in window) {
       new IntersectionObserver((entries) => {
         entries.forEach((e) => {
