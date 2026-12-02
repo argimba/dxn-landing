@@ -87,8 +87,9 @@ p { margin: 0 0 1em; }
   border-bottom: 1px solid var(--line);
 }
 .topbar__inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: flex; align-items: center; gap: .55rem; color: var(--navy); text-decoration: none; font: 800 1.1rem/1 var(--sans); letter-spacing: -.01em; }
-.brand__mark { width: 28px; height: 28px; color: var(--primary); }
+.brand { display: flex; align-items: center; gap: .55rem; color: var(--navy); text-decoration: none; font: 800 1.25rem/1 var(--sans); letter-spacing: -.01em; }
+.brand__mark { width: 40px; height: 36px; display: block; }
+.brand__accent { color: var(--primary); }
 
 /* Hero */
 .hero { padding: clamp(2.5rem, 7vw, 5.5rem) 0 clamp(3rem, 7vw, 5.5rem); background: linear-gradient(180deg, var(--surface) 0%, var(--white) 100%); }
