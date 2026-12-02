@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/img/reishi-hero.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/video/dxn-join-poster.webp" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -57,8 +57,11 @@
           </div>
           <p class="hero__countries">For friends in Cyprus, Germany, Spain, Italy, Poland, Hungary, Romania and the Czech&nbsp;Republic.</p>
         </div>
-        <figure class="hero__media">
-          <img src="assets/img/reishi-hero.webp" width="600" height="625" alt="Close-up of reishi (Ganoderma) mushrooms" fetchpriority="high">
+        <figure class="hero__media hero__media--video">
+          <video class="js-autovideo" muted loop playsinline preload="auto" poster="assets/video/dxn-join-poster.webp" width="540" height="960" aria-label="Short video: free registration, DXN around the world. Any questions? Are you ready? Contact me now.">
+            <source src="assets/video/dxn-join.mp4" type="video/mp4">
+          </video>
+          <button class="video-toggle" type="button" aria-pressed="false" hidden>Pause</button>
         </figure>
       </div>
     </section>
@@ -190,10 +193,10 @@
           </ul>
         </div>
         <figure class="company__video">
-          <video id="company-video" muted loop playsinline preload="none" poster="assets/video/dxn-company-poster.webp" width="540" height="676" aria-label="Video: how DXN cultivates Ganoderma and produces its products, from the farm to packing">
+          <video id="company-video" class="js-autovideo" muted loop playsinline preload="none" poster="assets/video/dxn-company-poster.webp" width="540" height="676" aria-label="Video: how DXN cultivates Ganoderma and produces its products, from the farm to packing">
             <source src="assets/video/dxn-company.mp4" type="video/mp4">
           </video>
-          <button class="company__toggle" type="button" aria-pressed="false" hidden>Pause</button>
+          <button class="video-toggle" type="button" aria-pressed="false" hidden>Pause</button>
           <figcaption>Video: DXN</figcaption>
         </figure>
       </div>

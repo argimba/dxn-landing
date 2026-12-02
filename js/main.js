@@ -62,11 +62,10 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     update();
   }
 
-  /* ---------- Company video: play only while visible ---------- */
-  const video = document.getElementById('company-video');
-  const toggle = document.querySelector('.company__toggle');
-  if (video) {
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* ---------- Videos (hero + company): muted, play only while visible ---------- */
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('video.js-autovideo').forEach((video) => {
+    const toggle = video.parentElement.querySelector('.video-toggle');
     let userPaused = reduceMotion;
 
     const setLabel = () => {
@@ -74,15 +73,16 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
       toggle.textContent = playing ? 'Pause' : 'Play';
       toggle.setAttribute('aria-pressed', String(!playing));
     };
-    video.addEventListener('play', setLabel);
-    video.addEventListener('pause', setLabel);
-    toggle.hidden = false;
-    setLabel();
-
-    toggle.addEventListener('click', () => {
-      if (video.paused) { userPaused = false; video.play().catch(() => {}); }
-      else { userPaused = true; video.pause(); }
-    });
+    if (toggle) {
+      video.addEventListener('play', setLabel);
+      video.addEventListener('pause', setLabel);
+      toggle.hidden = false;
+      setLabel();
+      toggle.addEventListener('click', () => {
+        if (video.paused) { userPaused = false; video.play().catch(() => {}); }
+        else { userPaused = true; video.pause(); }
+      });
+    }
 
     if ('IntersectionObserver' in window) {
       new IntersectionObserver((entries) => {
@@ -91,8 +91,10 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
           else if (!e.isIntersecting) video.pause();
         });
       }, { threshold: 0.35 }).observe(video);
+    } else if (!userPaused) {
+      video.play().catch(() => {});
     }
-  }
+  });
 
   /* ---------- Lead form ---------- */
   const form = document.getElementById('lead-form');
