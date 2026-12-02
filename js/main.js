@@ -5,8 +5,35 @@
 ------------------------------------------------------------------- */
 const FORM_ENDPOINT = '';
 
+// Registration links. Your sponsor code is built in, so new members are linked to you.
+// Greece and Hungary use your own DXN shop; every other country uses DXN eWorld.
+// When you register your domain on another country's shop, add it here.
+const SPONSOR_CODE = '828474608';
+const REGISTER_LINKS = {
+  GR: 'https://wellness.dxnshop.gr/dxnshop/webphp/signup.php',
+  HU: 'https://wellness.dxnshop.hu/dxnshop/webphp/signup.php',
+  DEFAULT: `https://eworld.dxn2u.com/auth/register/distributor/?ref=${SPONSOR_CODE}`,
+};
+
 (function () {
   'use strict';
+
+  /* ---------- Register online: pick the right link per country ---------- */
+  const regSelect = document.getElementById('reg-country');
+  const regGo = document.getElementById('reg-go');
+  const regHint = document.getElementById('reg-hint');
+  if (regSelect && regGo) {
+    const update = () => {
+      const c = regSelect.value;
+      regGo.href = REGISTER_LINKS[c] || REGISTER_LINKS.DEFAULT;
+      regHint.textContent = (c === 'GR' || c === 'HU')
+        ? "Opens my official DXN shop for your country. I'm already filled in as your sponsor."
+        : `Opens DXN eWorld, DXN's official registration site. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
+    };
+    regSelect.addEventListener('change', update);
+    document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
+    update();
+  }
 
   /* ---------- Company video: play only while visible ---------- */
   const video = document.getElementById('company-video');
