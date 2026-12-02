@@ -72,8 +72,11 @@ const T = Object.assign({
       return '';
     };
 
+    // Translated pages open eWorld in their own language; the English page uses the country's language.
+    const pageLang = document.documentElement.lang;
+    const pageEworldLang = pageLang === 'es' ? 'es-ES' : (pageLang !== 'en' && EWORLD_LANGS.includes(pageLang) ? pageLang : '');
     const linkFor = (c) => {
-      const lang = COUNTRY_LANG[c] || browserEworldLang();
+      const lang = pageEworldLang || COUNTRY_LANG[c] || browserEworldLang();
       return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
     };
 
@@ -84,7 +87,12 @@ const T = Object.assign({
     };
 
     // Translated pages (pl/, de/, ...) are for one country: preselect it. The English page guesses from the browser.
-    if (!regSelect.value) regSelect.value = document.documentElement.dataset.country || guessCountry();
+    // An ad link can choose the country: /el/?c=DE opens the Greek page with Germany selected.
+    const askedCountry = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+    const hasOption = (c) => c && [...regSelect.options].some((o) => o.value === c);
+    if (!regSelect.value) {
+      regSelect.value = hasOption(askedCountry) ? askedCountry : (document.documentElement.dataset.country || guessCountry());
+    }
     regSelect.addEventListener('change', update);
     document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
     update();
