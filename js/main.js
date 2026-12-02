@@ -13,8 +13,35 @@ const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
 const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
 const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', 'sk', 'bg', 'fr', 'nl', 'pt', 'tr', 'ar'];
 
+// Interface texts. The translated pages (el/, de/, ...) set window.I18N before this file.
+const T = Object.assign({
+  regHint: "Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: {code}.",
+  pause: 'Pause',
+  play: 'Play',
+  soundOn: 'Sound on',
+  soundOff: 'Sound off',
+  errName: 'Please enter your full name.',
+  errEmail: 'Please enter a valid email address.',
+  errConsent: 'Please tick the box so I can contact you.',
+  notConnected: 'The form is not connected yet. Please try again later.',
+  sending: 'Sending…',
+  send: 'Send my details',
+  okPrivacy: 'Thank you. I received your request and will reply by email.',
+  ok: 'Thank you! I received your details and will email you personally soon.',
+  fail: 'Sorry, something went wrong. Please check your connection and try again.'
+}, window.I18N || {});
+
 (function () {
   'use strict';
+
+  /* ---------- Language menu: close on outside click or Escape ---------- */
+  const langs = document.querySelector('.langs');
+  if (langs) {
+    document.addEventListener('click', (e) => { if (!langs.contains(e.target)) langs.open = false; });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary').focus(); }
+    });
+  }
 
   /* ---------- Register online: right link and language per country ---------- */
   const regSelect = document.getElementById('reg-country');
@@ -53,10 +80,11 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     const update = () => {
       const c = regSelect.value;
       regGo.href = linkFor(c);
-      regHint.textContent = `Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
+      regHint.textContent = T.regHint.replace('{code}', SPONSOR_CODE);
     };
 
-    if (!regSelect.value) regSelect.value = guessCountry();
+    // Translated pages (pl/, de/, ...) are for one country: preselect it. The English page guesses from the browser.
+    if (!regSelect.value) regSelect.value = document.documentElement.dataset.country || guessCountry();
     regSelect.addEventListener('change', update);
     document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
     update();
@@ -70,7 +98,7 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
 
     const setLabel = () => {
       const playing = !video.paused;
-      toggle.textContent = playing ? 'Pause' : 'Play';
+      toggle.textContent = playing ? T.pause : T.play;
       toggle.setAttribute('aria-pressed', String(!playing));
     };
     if (toggle) {
@@ -89,7 +117,7 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
       sound.hidden = false;
       sound.addEventListener('click', () => {
         video.muted = !video.muted;
-        sound.textContent = video.muted ? 'Sound on' : 'Sound off';
+        sound.textContent = video.muted ? T.soundOn : T.soundOff;
         sound.setAttribute('aria-pressed', String(!video.muted));
         if (!video.muted) {
           userPaused = false;
@@ -138,14 +166,14 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     const name = F.name.value.trim();
     const email = F.email.value.trim();
 
-    setError(F.name, name.length < 2 ? 'Please enter your full name.' : '');
+    setError(F.name, name.length < 2 ? T.errName : '');
     if (name.length < 2) firstBad = firstBad || F.name;
 
     const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
-    setError(F.email, emailOk ? '' : 'Please enter a valid email address.');
+    setError(F.email, emailOk ? '' : T.errEmail);
     if (!emailOk) firstBad = firstBad || F.email;
 
-    setError(F.consent, F.consent.checked ? '' : 'Please tick the box so I can contact you.');
+    setError(F.consent, F.consent.checked ? '' : T.errConsent);
     if (!F.consent.checked) firstBad = firstBad || F.consent;
 
     return firstBad;
@@ -167,7 +195,7 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     if (bad) { bad.focus(); return; }
 
     if (!FORM_ENDPOINT) {
-      show('The form is not connected yet. Please try again later.', 'error');
+      show(T.notConnected, 'error');
       return;
     }
 
@@ -176,7 +204,7 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     data.set('page', location.href.split('?')[0]);
 
     button.disabled = true;
-    button.textContent = 'Sending…';
+    button.textContent = T.sending;
 
     try {
       // Simple form POST: no CORS preflight, which Apps Script cannot answer.
@@ -187,13 +215,13 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
 
       form.classList.add('is-sent');
       show(F.topic.value === 'privacy'
-        ? 'Thank you. I received your request and will reply by email.'
-        : 'Thank you! I received your details and will email you personally soon.', 'ok');
+        ? T.okPrivacy
+        : T.ok, 'ok');
       form.scrollIntoView({ behavior: 'smooth', block: 'center' });
     } catch (err) {
-      show('Sorry, something went wrong. Please check your connection and try again.', 'error');
+      show(T.fail, 'error');
       button.disabled = false;
-      button.textContent = 'Send my details';
+      button.textContent = T.send;
     }
   });
 })();

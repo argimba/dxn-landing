@@ -1,11 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-country="">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reishi Club: Ganoderma, Reishi Coffee &amp; Kallow at DXN Member Price | Independent DXN Member</title>
   <meta name="description" content="Order DXN Ganoderma and spirulina supplements, Lingzhi coffee, Lion's Mane drinks and Kallow skincare at member price from your country's official DXN shop. Leave your details and I'll help you join, personally.">
   <link rel="canonical" href="https://argimba.github.io/dxn-landing/">
+  <link rel="alternate" hreflang="en" href="https://argimba.github.io/dxn-landing/">
+  <link rel="alternate" hreflang="el" href="https://argimba.github.io/dxn-landing/el/">
+  <link rel="alternate" hreflang="de" href="https://argimba.github.io/dxn-landing/de/">
+  <link rel="alternate" hreflang="es" href="https://argimba.github.io/dxn-landing/es/">
+  <link rel="alternate" hreflang="it" href="https://argimba.github.io/dxn-landing/it/">
+  <link rel="alternate" hreflang="pl" href="https://argimba.github.io/dxn-landing/pl/">
+  <link rel="alternate" hreflang="hu" href="https://argimba.github.io/dxn-landing/hu/">
+  <link rel="alternate" hreflang="ro" href="https://argimba.github.io/dxn-landing/ro/">
+  <link rel="alternate" hreflang="cs" href="https://argimba.github.io/dxn-landing/cs/">
+  <link rel="alternate" hreflang="x-default" href="https://argimba.github.io/dxn-landing/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0a2342">
 
@@ -23,7 +33,7 @@
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261203">
 </head>
 <body>
   <a class="skip" href="#join">Skip to the form</a>
@@ -34,7 +44,23 @@
         <img class="brand__mark" src="assets/logo-mark.svg" width="40" height="36" alt="">
         <span>Reishi <span class="brand__accent">Club</span></span>
       </a>
-      <a class="btn btn--small" href="#join">Get in touch</a>
+      <div class="topbar__end">
+        <details class="langs">
+          <summary class="langs__btn" aria-label="Language"><span data-lang-current>EN</span></summary>
+          <ul class="langs__menu">
+            <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
+            <li><a href="el/" hreflang="el" lang="el">Ελληνικά</a></li>
+            <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="es/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="it/" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="pl/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="hu/" hreflang="hu" lang="hu">Magyar</a></li>
+            <li><a href="ro/" hreflang="ro" lang="ro">Română</a></li>
+            <li><a href="cs/" hreflang="cs" lang="cs">Čeština</a></li>
+          </ul>
+        </details>
+        <a class="btn btn--small" href="#join">Get in touch</a>
+      </div>
     </div>
   </header>
 
@@ -307,16 +333,16 @@
             <label for="country">Country <span class="opt">(optional)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Select your country</option>
-              <option>Cyprus</option>
-              <option>Germany</option>
-              <option>Spain</option>
-              <option>Italy</option>
-              <option>Poland</option>
-              <option>Hungary</option>
-              <option>Romania</option>
-              <option>Czech Republic</option>
-              <option>Greece</option>
-              <option>Other</option>
+              <option value="Cyprus">Cyprus</option>
+              <option value="Germany">Germany</option>
+              <option value="Spain">Spain</option>
+              <option value="Italy">Italy</option>
+              <option value="Poland">Poland</option>
+              <option value="Hungary">Hungary</option>
+              <option value="Romania">Romania</option>
+              <option value="Czech Republic">Czech Republic</option>
+              <option value="Greece">Greece</option>
+              <option value="Other">Other</option>
             </select>
           </div>
           <div class="field">
@@ -353,6 +379,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=20261203" defer></script>
 </body>
 </html>
