@@ -5,15 +5,9 @@
 ------------------------------------------------------------------- */
 const FORM_ENDPOINT = '';
 
-// Registration links. Your sponsor code is built in, so new members are linked to you.
-// Greece and Hungary use your own DXN shop (already in Greek / Hungarian);
-// every other country uses DXN eWorld, opened in that country's language.
-// When you register your domain on another country's shop, add it to SHOP_SIGNUP.
+// Registration links: DXN eWorld for every country, with your sponsor code
+// and the page opened in the visitor's language.
 const SPONSOR_CODE = '828474608';
-const SHOP_SIGNUP = {
-  GR: 'https://wellness.dxnshop.gr/dxnshop/webphp/signup.php',
-  HU: 'https://wellness.dxnshop.hu/dxnshop/webphp/signup.php',
-};
 const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
 // Country -> eWorld language code
 const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
@@ -52,7 +46,6 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     };
 
     const linkFor = (c) => {
-      if (SHOP_SIGNUP[c]) return SHOP_SIGNUP[c];
       const lang = COUNTRY_LANG[c] || browserEworldLang();
       return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
     };
@@ -60,9 +53,7 @@ const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', '
     const update = () => {
       const c = regSelect.value;
       regGo.href = linkFor(c);
-      regHint.textContent = SHOP_SIGNUP[c]
-        ? "Opens my official DXN shop for your country, in your language. I'm already filled in as your sponsor."
-        : `Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
+      regHint.textContent = `Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: ${SPONSOR_CODE}.`;
     };
 
     if (!regSelect.value) regSelect.value = guessCountry();
