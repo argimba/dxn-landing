@@ -79,12 +79,12 @@ def build_og():
     bold = ["/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf"]
     reg = ["/System/Library/Fonts/Supplemental/Arial.ttf", "/System/Library/Fonts/Helvetica.ttc"]
     f_big, f_small, f_tag = font(bold, 54), font(reg, 26), font(bold, 22)
-    d.text((64, 86), "INDEPENDENT DXN MEMBER · GREECE", font=f_tag, fill=PRIMARY)
+    d.text((64, 86), "REISHI CLUB · INDEPENDENT DXN MEMBER", font=f_tag, fill=PRIMARY)
     y = 140
-    for line in ["Reishi coffee &", "Lion's Mane drinks,", "at member price"]:
+    for line in ["Ganoderma, reishi", "coffee & Kallow,", "at member price"]:
         d.text((64, y), line, font=f_big, fill=NAVY)
         y += 68
-    d.text((64, y + 30), "Coffee and Kallow skincare. Join online", font=f_small, fill=NAVY)
+    d.text((64, y + 30), "Join DXN online in a few minutes,", font=f_small, fill=NAVY)
     d.text((64, y + 66), "or ask me first.", font=f_small, fill=NAVY)
     og.save(ROOT / "assets" / "og-image.jpg", "JPEG", quality=85, optimize=True, progressive=True)
 
