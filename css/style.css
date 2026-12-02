@@ -9,7 +9,7 @@
   --navy: #0a2342;
   --navy-2: #072a48;
   --text: #3c4a5a;
-  --muted: #6d7884;
+  --muted: #56616d;
   --primary: #007090;
   --primary-dark: #005873;
   --primary-soft: #e3f1f6;
@@ -52,7 +52,7 @@ p { margin: 0 0 1em; }
   color: var(--primary);
   margin-bottom: .9rem;
 }
-.eyebrow--light { color: #9fd3e3; }
+.eyebrow--light { color: #cdeef7; }
 
 /* Buttons */
 .btn {
