@@ -41,6 +41,17 @@ const T = Object.assign({
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary').focus(); }
     });
+    // Switching language keeps the chosen country: a visitor in Germany who switches
+    // from /de/ to Greek still gets Germany preselected, not Cyprus.
+    langs.querySelectorAll('.langs__menu a').forEach((a) => {
+      a.addEventListener('click', () => {
+        const sel = document.getElementById('reg-country');
+        const c = sel && sel.value && sel.value !== 'OTHER' ? sel.value : '';
+        const url = new URL(a.getAttribute('href'), location.href);
+        if (c) url.searchParams.set('c', c); else url.searchParams.delete('c');
+        a.href = url.pathname + url.search;
+      });
+    });
   }
 
   /* ---------- Register online: right link and language per country ---------- */
