@@ -116,7 +116,12 @@
     "foot1": "Nezávislý člen DXN. Toto není oficiální web DXN.",
     "foot2": "Doplňky stravy nenahrazují pestrou a vyváženou stravu a zdravý životní styl.",
     "foot3": "DXN a názvy produktů jsou ochranné známky jejich vlastníka. Sortiment a ceny se liší podle země.",
-    "foot_privacy": ">Zásady ochrany osobních údajů</a>"
+    "foot_privacy": ">Zásady ochrany osobních údajů</a>",
+    "fb_h2": ">Reishi Club na Facebooku</h2>",
+    "fb_p": ">Nové produkty, fotky a krátká videa. Sledujte stránku, ať je uvidíte ve svém kanálu.</p>",
+    "fb_visit": "<span>Zobrazit stránku</span>",
+    "fb_follow": "<span>Sledovat</span>",
+    "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>"
   },
   "js": {
     "regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.",

@@ -116,7 +116,12 @@
     "foot1": "Miembro independiente de DXN. Esta no es la web oficial de DXN.",
     "foot2": "Los complementos alimenticios no deben sustituir una dieta variada y equilibrada ni un estilo de vida saludable.",
     "foot3": "DXN y los nombres de los productos son marcas de su titular. La gama y los precios varían según el país.",
-    "foot_privacy": ">Política de privacidad</a>"
+    "foot_privacy": ">Política de privacidad</a>",
+    "fb_h2": ">Reishi Club en Facebook</h2>",
+    "fb_p": ">Nuevos productos, fotos y vídeos cortos. Sigue la página para verlos en tu feed.</p>",
+    "fb_visit": "<span>Ver la página</span>",
+    "fb_follow": "<span>Seguir</span>",
+    "fb_hint": ">Se abre en una pestaña nueva. En Facebook, toca «Seguir».</p>"
   },
   "js": {
     "regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.",

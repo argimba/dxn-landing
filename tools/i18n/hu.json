@@ -121,7 +121,12 @@
     "foot1": "Független DXN tag. Ez nem a DXN hivatalos weboldala.",
     "foot2": "Az étrend-kiegészítők nem helyettesítik a változatos, kiegyensúlyozott étrendet és az egészséges életmódot.",
     "foot3": "A DXN és a terméknevek a tulajdonosuk védjegyei. A kínálat és az árak országonként eltérnek.",
-    "foot_privacy": ">Adatvédelmi tájékoztató</a>"
+    "foot_privacy": ">Adatvédelmi tájékoztató</a>",
+    "fb_h2": ">A Reishi Club a Facebookon</h2>",
+    "fb_p": ">Új termékek, fotók és rövid videók. Kövesd az oldalt, hogy megjelenjenek a hírfolyamodban.</p>",
+    "fb_visit": "<span>Oldal megtekintése</span>",
+    "fb_follow": "<span>Követés</span>",
+    "fb_hint": ">Új lapon nyílik meg. A Facebookon koppints a „Követés” gombra.</p>"
   },
   "js": {
     "regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.",
