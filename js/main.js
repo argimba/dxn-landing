@@ -10,7 +10,13 @@ const FORM_ENDPOINT = 'https://ipv4.reishiclub.eu/contact.php';
 const SPONSOR_CODE = '828474608';
 const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
 // Country -> eWorld language code
-const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
+// eWorld has one Spanish (es-ES), used for Latin America too.
+const COUNTRY_LANG = {
+  CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs',
+  MX: 'es-ES', CO: 'es-ES', EC: 'es-ES', PE: 'es-ES', BO: 'es-ES', NG: 'en'
+};
+// Countries outside the hero's EU list: for them the line "For friends in ..." names the visitor's country.
+const NEW_MARKETS = ['MX', 'CO', 'EC', 'PE', 'BO', 'NG'];
 const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', 'sk', 'bg', 'fr', 'nl', 'pt', 'tr', 'ar'];
 
 // Meta Pixel (dataset) ID from Events Manager. Empty = no pixel and no cookie banner.
@@ -201,6 +207,7 @@ const T = Object.assign({
       for (const l of browserLangs) {
         const [lang, region] = l.toLowerCase().split('-');
         if (lang === 'el') return region === 'cy' ? 'CY' : 'GR';
+        if ((lang === 'es' || lang === 'en') && region && NEW_MARKETS.includes(region.toUpperCase())) return region.toUpperCase();
         const map = { de: 'DE', es: 'ES', it: 'IT', pl: 'PL', hu: 'HU', ro: 'RO', cs: 'CZ' };
         if (map[lang]) return map[lang];
       }
@@ -215,10 +222,24 @@ const T = Object.assign({
       return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
     };
 
+    // Hero line "For friends in Cyprus, Germany, ..." lists the EU countries. A visitor from a newer
+    // market (Peru, Nigeria, ...) sees their own country instead. Only English and Spanish have this
+    // sentence (T.countryLine), because other languages inflect country names.
+    const heroCountries = document.querySelector('.hero__countries');
+    const heroCountriesDefault = heroCountries ? heroCountries.innerHTML : '';
+    const countryLine = T.countryLine || (document.documentElement.lang === 'en' ? 'For friends in {country}.' : '');
+    const updateHeroCountries = (c) => {
+      if (!heroCountries || !countryLine) return;
+      const opt = [...regSelect.options].find((o) => o.value === c);
+      if (opt && NEW_MARKETS.includes(c)) heroCountries.textContent = countryLine.replace('{country}', opt.textContent);
+      else heroCountries.innerHTML = heroCountriesDefault;
+    };
+
     const update = () => {
       const c = regSelect.value;
       regGo.href = linkFor(c);
       regHint.textContent = T.regHint.replace('{code}', SPONSOR_CODE);
+      updateHeroCountries(c);
     };
 
     // Translated pages (pl/, de/, ...) are for one country: preselect it. The English page guesses from the browser.
