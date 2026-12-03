@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Ir al formulario</a>
@@ -389,11 +389,22 @@
       <p><strong>Miembro independiente de DXN. Esta no es la web oficial de DXN.</strong></p>
       <p>Los complementos alimenticios no deben sustituir una dieta variada y equilibrada ni un estilo de vida saludable.</p>
       <p class="footer__small">DXN y los nombres de los productos son marcas de su titular. La gama y los precios varían según el país.</p>
-      <p><a href="../privacy.html">Política de privacidad</a></p>
+      <p><a href="../privacy.html">Política de privacidad</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Configuración de cookies</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Cookies para nuestros anuncios de Facebook</strong> Si lo permites, esta página usa el píxel de Meta para medir qué anuncios nuestros en Facebook traen visitas y contactos. Meta también puede usar estos datos para publicidad. <a href="../privacy.html#cookies">Más en la política de privacidad</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Rechazar</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.", "pause": "Pausa", "play": "Reproducir", "soundOn": "Activar sonido", "soundOff": "Quitar sonido", "errName": "Escribe tu nombre completo.", "errEmail": "Escribe un email válido.", "errConsent": "Marca la casilla para que pueda contactarte.", "notConnected": "El formulario aún no está conectado. Inténtalo de nuevo más tarde.", "sending": "Enviando…", "send": "Enviar mis datos", "okPrivacy": "Gracias. He recibido tu solicitud y te responderé por email.", "ok": "¡Gracias! He recibido tus datos y pronto te escribiré personalmente.", "fail": "Lo siento, algo ha fallado. Comprueba tu conexión e inténtalo de nuevo."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

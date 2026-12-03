@@ -121,7 +121,13 @@
     "fb_p": ">Nuevos productos, fotos y vídeos cortos. Sigue la página para verlos en tu feed.</p>",
     "fb_visit": "<span>Ver la página</span>",
     "fb_follow": "<span>Seguir</span>",
-    "fb_hint": ">Se abre en una pestaña nueva. En Facebook, toca «Seguir».</p>"
+    "fb_hint": ">Se abre en una pestaña nueva. En Facebook, toca «Seguir».</p>",
+    "consent_title": ">Cookies para nuestros anuncios de Facebook</strong>",
+    "consent_text": "Si lo permites, esta página usa el píxel de Meta para medir qué anuncios nuestros en Facebook traen visitas y contactos. Meta también puede usar estos datos para publicidad.",
+    "consent_more": ">Más en la política de privacidad</a></p>",
+    "consent_no": ">Rechazar</button>",
+    "consent_yes": ">Aceptar</button>",
+    "consent_settings": ">Configuración de cookies</button>"
   },
   "js": {
     "regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.",

@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Zum Formular springen</a>
@@ -389,11 +389,22 @@
       <p><strong>Unabhängiges DXN-Mitglied. Dies ist nicht die offizielle DXN-Website.</strong></p>
       <p>Nahrungsergänzungsmittel sind kein Ersatz für eine abwechslungsreiche, ausgewogene Ernährung und eine gesunde Lebensweise.</p>
       <p class="footer__small">DXN und die Produktnamen sind Marken ihres Inhabers. Sortiment und Preise sind je nach Land unterschiedlich.</p>
-      <p><a href="../privacy.html">Datenschutzerklärung</a></p>
+      <p><a href="../privacy.html">Datenschutzerklärung</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Cookie-Einstellungen</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Cookies für unsere Facebook-Werbung</strong> Wenn du zustimmst, nutzt diese Seite das Meta-Pixel, um zu messen, welche unserer Facebook-Anzeigen Besucher und Kontakte bringen. Meta kann diese Daten auch für Werbung nutzen. <a href="../privacy.html#cookies">Mehr in der Datenschutzerklärung</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Ablehnen</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Öffnet DXN eWorld, die offizielle Anmeldeseite von DXN, in deiner Sprache. Wenn das Feld für den Sponsor-Code leer ist, gib meinen ein: {code}.", "pause": "Pause", "play": "Abspielen", "soundOn": "Ton an", "soundOff": "Ton aus", "errName": "Bitte gib deinen vollständigen Namen ein.", "errEmail": "Bitte gib eine gültige E-Mail-Adresse ein.", "errConsent": "Bitte setz das Häkchen, damit ich dich kontaktieren kann.", "notConnected": "Das Formular ist noch nicht verbunden. Bitte versuch es später noch einmal.", "sending": "Wird gesendet…", "send": "Daten senden", "okPrivacy": "Danke. Ich habe deine Anfrage erhalten und antworte dir per E-Mail.", "ok": "Danke! Ich habe deine Daten erhalten und schreibe dir bald persönlich.", "fail": "Leider ist etwas schiefgelaufen. Bitte prüf deine Verbindung und versuch es noch einmal."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

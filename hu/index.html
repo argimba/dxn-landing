@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Ugrás az űrlaphoz</a>
@@ -389,11 +389,22 @@
       <p><strong>Független DXN tag. Ez nem a DXN hivatalos weboldala.</strong></p>
       <p>Az étrend-kiegészítők nem helyettesítik a változatos, kiegyensúlyozott étrendet és az egészséges életmódot.</p>
       <p class="footer__small">A DXN és a terméknevek a tulajdonosuk védjegyei. A kínálat és az árak országonként eltérnek.</p>
-      <p><a href="../privacy.html">Adatvédelmi tájékoztató</a></p>
+      <p><a href="../privacy.html">Adatvédelmi tájékoztató</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Süti-beállítások</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Sütik a Facebook-hirdetéseinkhez</strong> Ha engedélyezed, az oldal a Meta Pixelt használja annak mérésére, hogy mely Facebook-hirdetéseink hoznak látogatókat és érdeklődőket. A Meta ezeket az adatokat hirdetésekhez is felhasználhatja. <a href="../privacy.html#cookies">Bővebben az adatvédelmi tájékoztatóban</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Elutasítom</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Elfogadom</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.", "pause": "Szünet", "play": "Lejátszás", "soundOn": "Hang be", "soundOff": "Hang ki", "errName": "Add meg a teljes neved.", "errEmail": "Adj meg egy érvényes e-mail-címet.", "errConsent": "Jelöld be a négyzetet, hogy felvehessem veled a kapcsolatot.", "notConnected": "Az űrlap még nincs bekötve. Kérlek, próbáld újra később.", "sending": "Küldés…", "send": "Adataim elküldése", "okPrivacy": "Köszönöm. Megkaptam a kérésedet, és e-mailben válaszolok.", "ok": "Köszönöm! Megkaptam az adataidat, és hamarosan személyesen írok neked.", "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

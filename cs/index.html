@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Přejít na formulář</a>
@@ -389,11 +389,22 @@
       <p><strong>Nezávislý člen DXN. Toto není oficiální web DXN.</strong></p>
       <p>Doplňky stravy nenahrazují pestrou a vyváženou stravu a zdravý životní styl.</p>
       <p class="footer__small">DXN a názvy produktů jsou ochranné známky jejich vlastníka. Sortiment a ceny se liší podle země.</p>
-      <p><a href="../privacy.html">Zásady ochrany osobních údajů</a></p>
+      <p><a href="../privacy.html">Zásady ochrany osobních údajů</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Nastavení cookies</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Cookies pro naše reklamy na Facebooku</strong> Pokud souhlasíte, tato stránka používá Meta Pixel k měření, které naše reklamy na Facebooku přinášejí návštěvníky a kontakty. Meta může tato data použít také k reklamě. <a href="../privacy.html#cookies">Více v zásadách ochrany osobních údajů</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Odmítnout</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Přijmout</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.", "pause": "Pauza", "play": "Přehrát", "soundOn": "Zapnout zvuk", "soundOff": "Vypnout zvuk", "errName": "Zadejte prosím své celé jméno.", "errEmail": "Zadejte prosím platnou e-mailovou adresu.", "errConsent": "Zaškrtněte prosím políčko, jinak vás nemohu kontaktovat.", "notConnected": "Formulář zatím není připojený. Zkuste to prosím později.", "sending": "Odesílání…", "send": "Odeslat moje údaje", "okPrivacy": "Děkuji. Vaše žádost dorazila a odpovím vám e-mailem.", "ok": "Děkuji! Vaše údaje dorazily a brzy vám osobně napíšu.", "fail": "Omlouvám se, něco se pokazilo. Zkontrolujte připojení a zkuste to znovu."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

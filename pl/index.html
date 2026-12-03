@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Przejdź do formularza</a>
@@ -389,11 +389,22 @@
       <p><strong>Niezależny członek DXN. To nie jest oficjalna strona DXN.</strong></p>
       <p>Suplementy diety nie mogą zastępować zróżnicowanej, zbilansowanej diety i zdrowego trybu życia.</p>
       <p class="footer__small">DXN i nazwy produktów są znakami towarowymi ich właściciela. Asortyment i ceny różnią się w zależności od kraju.</p>
-      <p><a href="../privacy.html">Polityka prywatności</a></p>
+      <p><a href="../privacy.html">Polityka prywatności</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Ustawienia cookie</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Pliki cookie dla naszych reklam na Facebooku</strong> Za Twoją zgodą ta strona używa Piksela Meta, aby mierzyć, które z naszych reklam na Facebooku przyciągają odwiedzających i kontakty. Meta może też wykorzystywać te dane do reklam. <a href="../privacy.html#cookies">Więcej w polityce prywatności</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Odrzuć</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Akceptuję</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Otwiera DXN eWorld, oficjalną stronę rejestracji DXN, w Twoim języku. Jeśli pole kodu sponsora jest puste, wpisz mój: {code}.", "pause": "Pauza", "play": "Odtwórz", "soundOn": "Włącz dźwięk", "soundOff": "Wyłącz dźwięk", "errName": "Wpisz swoje imię i nazwisko.", "errEmail": "Wpisz poprawny adres e-mail.", "errConsent": "Zaznacz pole, aby umożliwić kontakt.", "notConnected": "Formularz nie jest jeszcze podłączony. Spróbuj ponownie później.", "sending": "Wysyłanie…", "send": "Wyślij moje dane", "okPrivacy": "Dziękuję. Twój wniosek dotarł, odpowiem e-mailem.", "ok": "Dziękuję! Twoje dane dotarły, wkrótce napiszę do Ciebie osobiście.", "fail": "Przepraszam, coś poszło nie tak. Sprawdź połączenie i spróbuj ponownie."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

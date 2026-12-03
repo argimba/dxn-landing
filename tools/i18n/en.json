@@ -118,6 +118,12 @@
     "fb_p": ">New products, photos and short videos. Follow the page to see them in your feed.</p>",
     "fb_visit": "<span>Visit the page</span>",
     "fb_follow": "<span>Follow</span>",
-    "fb_hint": ">Opens in a new tab. On Facebook, tap “Follow”.</p>"
+    "fb_hint": ">Opens in a new tab. On Facebook, tap “Follow”.</p>",
+    "consent_title": ">Cookies for our Facebook ads</strong>",
+    "consent_text": "If you allow it, this page uses the Meta Pixel to measure which of our Facebook ads bring visitors and contacts. Meta may also use this data for advertising.",
+    "consent_more": ">More in the privacy policy</a></p>",
+    "consent_no": ">Decline</button>",
+    "consent_yes": ">Accept</button>",
+    "consent_settings": ">Cookie settings</button>"
   }
 }

@@ -16,6 +16,20 @@ Static landing page (HTML/CSS/JS) for an independent DXN member. Hosted on GitHu
 - The DXN logo is not used as this site's brand. The banners are cropped so that their
   marketing text (some of it health claims) does not appear, and the video is cropped below its captions.
 
+## Meta Pixel (Facebook ads)
+
+Set `META_PIXEL_ID` at the top of `js/main.js` (Meta Events Manager > your pixel > Settings). While it is empty, there is no
+pixel and no cookie notice. With an ID, visitors see a cookie notice; the pixel loads only after they click Accept
+("Cookie settings" in the footer lets them change their mind). No name, email or message is ever sent to Meta.
+
+Events sent:
+- `PageView`: page opened
+- `Lead`: contact form sent (not for privacy requests), with the topic and page language
+- `RegisterClick` (custom): click on "Register on DXN", with the chosen country. The sign-up itself happens on DXN eWorld and is not visible.
+- `FacebookPageClick` (custom): click on Visit / Follow in the Facebook section
+
+The privacy policy (`privacy.html#cookies`) describes this. Change it too if you change what is sent.
+
 ## Apps Script setup (short version)
 
 1. Create a Google Sheet. Extensions > Apps Script. Paste `apps-script/Code.gs`. Save.

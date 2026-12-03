@@ -33,7 +33,7 @@
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261203b">
+  <link rel="stylesheet" href="css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Skip to the form</a>
@@ -389,10 +389,21 @@
       <p><strong>Independent DXN member. This is not the official DXN website.</strong></p>
       <p>Food supplements should not replace a varied, balanced diet and a healthy lifestyle.</p>
       <p class="footer__small">DXN and the product names are trademarks of their owner. Product range and prices vary by country.</p>
-      <p><a href="privacy.html">Privacy policy</a></p>
+      <p><a href="privacy.html">Privacy policy</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Cookie settings</button></span></p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261203d" defer></script>
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Cookies for our Facebook ads</strong> If you allow it, this page uses the Meta Pixel to measure which of our Facebook ads bring visitors and contacts. Meta may also use this data for advertising. <a href="privacy.html#cookies">More in the privacy policy</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Decline</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js?v=20261203e" defer></script>
 </body>
 </html>

@@ -121,7 +121,13 @@
     "fb_p": ">Nowe produkty, zdjęcia i krótkie filmy. Obserwuj stronę, aby widzieć je w swoim kanale.</p>",
     "fb_visit": "<span>Zobacz stronę</span>",
     "fb_follow": "<span>Obserwuj</span>",
-    "fb_hint": ">Otwiera się w nowej karcie. Na Facebooku kliknij „Obserwuj”.</p>"
+    "fb_hint": ">Otwiera się w nowej karcie. Na Facebooku kliknij „Obserwuj”.</p>",
+    "consent_title": ">Pliki cookie dla naszych reklam na Facebooku</strong>",
+    "consent_text": "Za Twoją zgodą ta strona używa Piksela Meta, aby mierzyć, które z naszych reklam na Facebooku przyciągają odwiedzających i kontakty. Meta może też wykorzystywać te dane do reklam.",
+    "consent_more": ">Więcej w polityce prywatności</a></p>",
+    "consent_no": ">Odrzuć</button>",
+    "consent_yes": ">Akceptuję</button>",
+    "consent_settings": ">Ustawienia cookie</button>"
   },
   "js": {
     "regHint": "Otwiera DXN eWorld, oficjalną stronę rejestracji DXN, w Twoim języku. Jeśli pole kodu sponsora jest puste, wpisz mój: {code}.",

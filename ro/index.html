@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203b">
+  <link rel="stylesheet" href="../css/style.css?v=20261203c">
 </head>
 <body>
   <a class="skip" href="#join">Mergi la formular</a>
@@ -389,11 +389,22 @@
       <p><strong>Membru DXN independent. Acesta nu este site-ul oficial DXN.</strong></p>
       <p>Suplimentele alimentare nu trebuie să înlocuiască o dietă variată și echilibrată și un stil de viață sănătos.</p>
       <p class="footer__small">DXN și numele produselor sunt mărci ale proprietarului lor. Gama și prețurile diferă de la o țară la alta.</p>
-      <p><a href="../privacy.html">Politica de confidențialitate</a></p>
+      <p><a href="../privacy.html">Politica de confidențialitate</a><span class="footer__cookies" hidden> · <button type="button" class="linkbtn" data-consent-open>Setări cookie</button></span></p>
     </div>
   </footer>
 
+  <!-- Cookie consent: shown only once a Meta Pixel ID is set in js/main.js -->
+  <div class="consent" id="cookie-consent" role="region" aria-labelledby="cookie-consent-title" hidden>
+    <div class="consent__inner">
+      <p class="consent__text"><strong id="cookie-consent-title">Cookie-uri pentru reclamele noastre pe Facebook</strong> Dacă permiți, această pagină folosește Pixelul Meta ca să măsoare care dintre reclamele noastre pe Facebook aduc vizitatori și contacte. Meta poate folosi aceste date și pentru publicitate. <a href="../privacy.html#cookies">Mai multe în politica de confidențialitate</a></p>
+      <div class="consent__actions">
+        <button type="button" class="btn btn--small consent__btn" data-consent="no">Refuz</button>
+        <button type="button" class="btn btn--small consent__btn" data-consent="yes">Accept</button>
+      </div>
+    </div>
+  </div>
+
   <script>window.I18N = {"regHint": "Deschide DXN eWorld, site-ul oficial de înscriere DXN, în limba ta. Dacă codul de sponsor este gol, scrie-l pe al meu: {code}.", "pause": "Pauză", "play": "Redă", "soundOn": "Pornește sunetul", "soundOff": "Oprește sunetul", "errName": "Scrie-ți numele complet.", "errEmail": "Scrie o adresă de email validă.", "errConsent": "Bifează căsuța ca să te pot contacta.", "notConnected": "Formularul nu este încă conectat. Încearcă din nou mai târziu.", "sending": "Se trimite…", "send": "Trimite datele mele", "okPrivacy": "Mulțumesc. Am primit cererea ta și îți voi răspunde pe email.", "ok": "Mulțumesc! Am primit datele tale și îți voi scrie personal în curând.", "fail": "Ne pare rău, ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou."};</script>
-  <script src="../js/main.js?v=20261203d" defer></script>
+  <script src="../js/main.js?v=20261203e" defer></script>
 </body>
 </html>

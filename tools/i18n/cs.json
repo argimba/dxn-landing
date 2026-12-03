@@ -121,7 +121,13 @@
     "fb_p": ">Nové produkty, fotky a krátká videa. Sledujte stránku, ať je uvidíte ve svém kanálu.</p>",
     "fb_visit": "<span>Zobrazit stránku</span>",
     "fb_follow": "<span>Sledovat</span>",
-    "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>"
+    "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>",
+    "consent_title": ">Cookies pro naše reklamy na Facebooku</strong>",
+    "consent_text": "Pokud souhlasíte, tato stránka používá Meta Pixel k měření, které naše reklamy na Facebooku přinášejí návštěvníky a kontakty. Meta může tato data použít také k reklamě.",
+    "consent_more": ">Více v zásadách ochrany osobních údajů</a></p>",
+    "consent_no": ">Odmítnout</button>",
+    "consent_yes": ">Přijmout</button>",
+    "consent_settings": ">Nastavení cookies</button>"
   },
   "js": {
     "regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.",

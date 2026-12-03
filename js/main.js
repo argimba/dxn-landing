@@ -13,6 +13,11 @@ const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
 const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
 const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', 'sk', 'bg', 'fr', 'nl', 'pt', 'tr', 'ar'];
 
+// Meta Pixel for the Facebook ads. Paste the Pixel ID from Meta Events Manager
+// (Data sources > your pixel > Settings), e.g. '123456789012345'.
+// Empty = no pixel and no cookie banner. The pixel loads only after the visitor clicks Accept.
+const META_PIXEL_ID = '';
+
 // Interface texts. The translated pages (el/, de/, ...) set window.I18N before this file.
 const T = Object.assign({
   regHint: "Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: {code}.",
@@ -53,6 +58,60 @@ const T = Object.assign({
       });
     });
   }
+
+  /* ---------- Meta Pixel, only after consent ---------- */
+  const CONSENT_KEY = 'rc-consent-v1';
+  const readConsent = () => { try { return localStorage.getItem(CONSENT_KEY); } catch (_) { return null; } };
+  const saveConsent = (v) => { try { localStorage.setItem(CONSENT_KEY, v); } catch (_) { /* private mode */ } };
+  let pixelOn = false;
+
+  // Sends an event to Meta, only if the visitor accepted.
+  const track = (event, params, custom) => {
+    if (!pixelOn || !window.fbq) return;
+    window.fbq(custom ? 'trackCustom' : 'track', event, params || {});
+  };
+
+  const loadPixel = () => {
+    if (pixelOn || !/^\d{10,20}$/.test(META_PIXEL_ID)) return;
+    pixelOn = true;
+    /* Meta's standard base code */
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  };
+
+  const consentBox = document.getElementById('cookie-consent');
+  if (META_PIXEL_ID && consentBox) {
+    const footerLink = document.querySelector('.footer__cookies');
+    const showBox = () => { consentBox.hidden = false; };
+    consentBox.querySelectorAll('[data-consent]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const v = b.dataset.consent;
+        const was = readConsent();
+        saveConsent(v);
+        consentBox.hidden = true;
+        if (v === 'yes') loadPixel();
+        // Withdrawing consent: reload so the pixel already in the page is gone.
+        else if (was === 'yes' && pixelOn) location.reload();
+      });
+    });
+    if (footerLink) {
+      footerLink.hidden = false;
+      footerLink.querySelector('[data-consent-open]').addEventListener('click', showBox);
+    }
+    const c = readConsent();
+    if (c === 'yes') loadPixel();
+    else if (c !== 'no') showBox();
+  }
+
+  // Clicks on the "Reishi Club on Facebook" buttons
+  document.querySelectorAll('.fb__actions a').forEach((a) => {
+    a.addEventListener('click', () => track('FacebookPageClick', { button: a.classList.contains('btn--fb-follow') ? 'follow' : 'visit' }, true));
+  });
 
   /* ---------- Register online: right link and language per country ---------- */
   const regSelect = document.getElementById('reg-country');
@@ -105,6 +164,8 @@ const T = Object.assign({
       regSelect.value = hasOption(askedCountry) ? askedCountry : (document.documentElement.dataset.country || guessCountry());
     }
     regSelect.addEventListener('change', update);
+    // Click on "Register on DXN" (the sign-up itself happens on DXN's site, which the pixel can't see)
+    regGo.addEventListener('click', () => track('RegisterClick', { country: regSelect.value || 'none', lang: document.documentElement.lang }, true));
     document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
     update();
   }
@@ -233,6 +294,8 @@ const T = Object.assign({
       if (!ok) throw new Error('rejected');
 
       form.classList.add('is-sent');
+      // A new contact from the form (privacy requests are not leads). No name or email is sent to Meta.
+      if (F.topic.value !== 'privacy') track('Lead', { content_name: F.topic.value || 'contact', lang: document.documentElement.lang });
       show(F.topic.value === 'privacy'
         ? T.okPrivacy
         : T.ok, 'ok');

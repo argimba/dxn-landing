@@ -359,3 +359,30 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
   .fb__actions { gap: .6rem; }
   .fb__actions .btn { padding: .85rem 1.05rem; font-size: .95rem; }
 }
+
+/* ---------- Cookie consent (Meta Pixel) ---------- */
+.consent {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  padding: 0 16px 16px;
+}
+.consent__inner {
+  max-width: 760px; margin: 0 auto; padding: 1.1rem 1.25rem;
+  background: var(--white); color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 18px 40px -16px rgba(10, 35, 66, .45);
+  display: flex; gap: 1rem 1.25rem; align-items: center;
+}
+.consent__text { margin: 0; font-size: .92rem; line-height: 1.5; }
+.consent__text strong { display: block; color: var(--navy); margin-bottom: .2rem; }
+.consent__text a { color: var(--primary); }
+.consent__actions { display: flex; gap: .6rem; flex-shrink: 0; }
+/* Accept and Decline look the same, so neither is pushed (Greek DPA guidance). */
+.consent__btn { min-width: 7.5rem; justify-content: center; }
+.linkbtn {
+  background: none; border: 0; padding: 0; font: inherit; color: #9fd3e3;
+  text-decoration: underline; cursor: pointer;
+}
+@media (max-width: 620px) {
+  .consent__inner { flex-direction: column; align-items: stretch; }
+  .consent__actions .consent__btn { flex: 1; min-width: 0; }
+}
