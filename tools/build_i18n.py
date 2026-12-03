@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 I18N = ROOT / 'tools' / 'i18n'
-BASE = 'https://argimba.github.io/dxn-landing/'
+BASE = 'https://reishiclub.eu/'
 LANGS = ['el', 'de', 'es', 'it', 'pl', 'hu', 'ro', 'cs']
 
 
