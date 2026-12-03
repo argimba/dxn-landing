@@ -1,9 +1,9 @@
 /* ------------------------------------------------------------------
    SETTINGS
-   Paste the URL of your Google Apps Script web app here
-   (it ends in /exec). See apps-script/README for the steps.
+   The form is received by server/contact.php on the Pointer hosting
+   (served over HTTPS at ipv4.reishiclub.eu).
 ------------------------------------------------------------------- */
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://ipv4.reishiclub.eu/contact.php';
 
 // Registration links: DXN eWorld for every country, with your sponsor code
 // and the page opened in the visitor's language.
@@ -215,7 +215,7 @@ const T = Object.assign({
     button.textContent = T.sending;
 
     try {
-      // Simple form POST: no CORS preflight, which Apps Script cannot answer.
+      // Simple form POST (no CORS preflight); contact.php answers with CORS headers.
       const res = await fetch(FORM_ENDPOINT, { method: 'POST', body: data });
       let ok = res.ok;
       try { const json = await res.json(); ok = json.ok !== false; } catch (_) { /* opaque body */ }
