@@ -137,6 +137,11 @@
     "send": "Odeslat moje údaje",
     "okPrivacy": "Děkuji. Vaše žádost dorazila a odpovím vám e-mailem.",
     "ok": "Děkuji! Vaše údaje dorazily a brzy vám osobně napíšu.",
-    "fail": "Omlouvám se, něco se pokazilo. Zkontrolujte připojení a zkuste to znovu."
+    "fail": "Omlouvám se, něco se pokazilo. Zkontrolujte připojení a zkuste to znovu.",
+    "cookieText": "S tvým souhlasem tato stránka používá Meta Pixel (soubory cookie od Facebooku), aby měřila, které reklamy sem přivádějí návštěvníky. Bez něj stránka funguje stejně.",
+    "cookieAccept": "Přijmout",
+    "cookieReject": "Odmítnout",
+    "cookieMore": "Zásady ochrany osobních údajů",
+    "cookieSettings": "Nastavení cookies"
   }
 }

@@ -137,6 +137,11 @@
     "send": "Trimite datele mele",
     "okPrivacy": "Mulțumesc. Am primit cererea ta și îți voi răspunde pe email.",
     "ok": "Mulțumesc! Am primit datele tale și îți voi scrie personal în curând.",
-    "fail": "Ne pare rău, ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou."
+    "fail": "Ne pare rău, ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou.",
+    "cookieText": "Cu acordul tău, această pagină folosește Meta Pixel (cookie-uri de la Facebook) pentru a măsura ce reclame aduc vizitatori aici. Fără el, pagina funcționează la fel.",
+    "cookieAccept": "Accept",
+    "cookieReject": "Refuz",
+    "cookieMore": "Politica de confidențialitate",
+    "cookieSettings": "Setări cookie"
   }
 }

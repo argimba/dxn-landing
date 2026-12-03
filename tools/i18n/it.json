@@ -137,6 +137,11 @@
     "send": "Invia i miei dati",
     "okPrivacy": "Grazie. Ho ricevuto la tua richiesta e ti risponderò via email.",
     "ok": "Grazie! Ho ricevuto i tuoi dati e ti scriverò presto personalmente.",
-    "fail": "Spiacente, qualcosa è andato storto. Controlla la connessione e riprova."
+    "fail": "Spiacente, qualcosa è andato storto. Controlla la connessione e riprova.",
+    "cookieText": "Con il tuo consenso, questa pagina usa il Meta Pixel (cookie di Facebook) per misurare quali annunci portano visitatori qui. Senza di esso, la pagina funziona allo stesso modo.",
+    "cookieAccept": "Accetta",
+    "cookieReject": "Rifiuta",
+    "cookieMore": "Informativa sulla privacy",
+    "cookieSettings": "Impostazioni cookie"
   }
 }

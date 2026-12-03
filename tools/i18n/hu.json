@@ -1,5 +1,8 @@
 {
-  "meta": { "country": "HU", "locale": "hu_HU" },
+  "meta": {
+    "country": "HU",
+    "locale": "hu_HU"
+  },
   "html": {
     "title": "Reishi Club: Ganoderma, reishi kávé &amp; Kallow DXN tagi áron | Független DXN tag",
     "desc": "Rendelj DXN Ganoderma és spirulina étrend-kiegészítőket, Lingzhi kávét, Lion's Mane italokat és Kallow kozmetikumokat tagi áron az országod hivatalos DXN boltjából. Hagyd meg az adataidat, és személyesen segítek csatlakozni.",
@@ -22,7 +25,6 @@
     "video1": "Videó: egy nő DXN termékeket mutat be: Reishi Gano, Ganocelium, spirulina, Morinzhi, Reishi Gano Tea, Lingzhi kávé, Lion's Mane kávé és Kallow kozmetikumok. Angolul azt mondja: Szia! Ezek a kedvenc DXN termékeim. Szeretnéd őket tagi áron? Írj nekem!",
     "sound_on": ">Hang be</button>",
     "pause": ">Szünet</button>",
-
     "prod_eyebrow": ">A termékek</p>",
     "prod_h2": "Kávék és italok, amelyek rendelésében segítek",
     "alt_lbc": "DXN Lingzhi Black Coffee csomag",
@@ -35,7 +37,6 @@
     "p_lm": "Lion's Mane Coffee, Lion's Mane Oocha tea és Lion's Mane Lemon Tea, Lion's Mane gombával (süngomba, Hericium erinaceus) készítve.",
     "p_cc": "Krémes 3 az 1-ben kávé Cordycepsszel. Lágy, tejes, és egy perc alatt kész.",
     "note_range": "A kínálat és az árak az országod hivatalos DXN boltjától függnek.",
-
     "supp_eyebrow": ">Étrend-kiegészítők</p>",
     "supp_h2": "Ganoderma, spirulina és még több",
     "supp_p": "A DXN leginkább a Ganoderma étrend-kiegészítőiről ismert. Íme néhány a kínálatból, mind tagi áron, amint csatlakozol.",
@@ -48,7 +49,6 @@
     "p_sp": "Tabletták spirulinából, egy kékeszöld mikroalgából. 120 tabletta, egyenként 250&nbsp;mg.",
     "p_mo": "Fogyasztásra kész gyümölcsital nonival (Morinda citrifolia). 285&nbsp;ml-es palack.",
     "note_supp": "Az étrend-kiegészítők nem helyettesítik a változatos, kiegyensúlyozott étrendet. Használat előtt olvasd el a címkét és az ajánlott napi adagot. Az elérhetőség az országod hivatalos DXN boltjától függ.",
-
     "skin_eyebrow": "Bőr- és testápolás",
     "skin_h2": "Kallow kozmetikumok, szintén tagi áron",
     "skin_p": "A tagi ár nem csak a kávéra vonatkozik. A DXN Kallow termékcsaládja arc-, test- és hajápolást is kínál, és minden termék tagi áron kapható, amint csatlakozol.",
@@ -61,7 +61,6 @@
     "p_lotion": "Lágy illatú testápoló pumpás flakonban, mindennapi használatra.",
     "p_mist": "Könnyű, illatos permet hajra és testre, aloéval és hialuronsavval.",
     "note_kallow": "A Kallow termékek elérhetősége az országod hivatalos DXN boltjától függ.",
-
     "how_eyebrow": ">Hogyan működik?</p>",
     "how_h2": "Három lépés a tagi árig",
     "s1h": "Regisztrálj, vagy kérdezz előbb",
@@ -70,7 +69,6 @@
     "s2p": "Kérdésed van a termékekről, a regisztrációról vagy az első rendelésről? Személyesen válaszolok, angolul. Magyarul is írhatsz nekem.",
     "s3h": "Rendelj tagi áron",
     "s3p": "Az országod hivatalos DXN boltjában rendelsz, mindig tagi áron.",
-
     "about_eyebrow": ">A DXN-ről</p>",
     "about_h2": "Egy gomba köré épült vállalat",
     "about1": "A DXN-t 1993-ban alapították Malajziában, a Ganoderma köré: ez a gomba reishi vagy lingzhi néven is ismert.",
@@ -81,7 +79,6 @@
     "fact3": "<span>piac világszerte</span>",
     "video2": "Videó: hogyan termeszti a DXN a Ganodermát és hogyan készülnek a termékei, a farmtól a csomagolásig",
     "figcap": "<figcaption>Videó: DXN</figcaption>",
-
     "reg_eyebrow": ">Online regisztráció</p>",
     "reg_h2": "Legyél tag néhány perc alatt",
     "reg_p": "Válaszd ki az országod, és regisztrálj a DXN hivatalos oldalán. Automatikusan hozzám kapcsolódsz, mint szponzorodhoz, így bármikor segíthetek, ha szükséged van rá.",
@@ -100,7 +97,6 @@
     "c_other": ">Egyéb</option>",
     "reg_btn": ">Regisztráció a DXN-nél</a>",
     "reg_hint": "A DXN hivatalos regisztrációs oldala új lapon nyílik meg.",
-
     "form_eyebrow": ">Előbb beszélnél?</p>",
     "form_h2": ">Kérdezz bármit</h2>",
     "form_p": "Hagyd meg az adataidat, és személyesen válaszolok e-mailben, általában egy-két napon belül.",
@@ -117,7 +113,6 @@
     "honeypot": ">Ezt a mezőt hagyd üresen</label>",
     "consent": "Hozzájárulok, hogy az adataimat tárolják és felhasználják arra, hogy a DXN tagsággal kapcsolatban felvegyék velem a kapcsolatot, az <a href=\"privacy.html\">adatvédelmi tájékoztatóban</a> (angol nyelvű) leírtak szerint. A hozzájárulásomat bármikor visszavonhatom.",
     "send": ">Adataim elküldése</button>",
-
     "foot1": "Független DXN tag. Ez nem a DXN hivatalos weboldala.",
     "foot2": "Az étrend-kiegészítők nem helyettesítik a változatos, kiegyensúlyozott étrendet és az egészséges életmódot.",
     "foot3": "A DXN és a terméknevek a tulajdonosuk védjegyei. A kínálat és az árak országonként eltérnek.",
@@ -142,6 +137,11 @@
     "send": "Adataim elküldése",
     "okPrivacy": "Köszönöm. Megkaptam a kérésedet, és e-mailben válaszolok.",
     "ok": "Köszönöm! Megkaptam az adataidat, és hamarosan személyesen írok neked.",
-    "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra."
+    "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra.",
+    "cookieText": "A hozzájárulásoddal ez az oldal a Meta Pixelt (a Facebook sütijeit) használja annak mérésére, hogy mely hirdetések hoznak ide látogatókat. Nélküle az oldal ugyanúgy működik.",
+    "cookieAccept": "Elfogadom",
+    "cookieReject": "Elutasítom",
+    "cookieMore": "Adatvédelmi szabályzat",
+    "cookieSettings": "Süti-beállítások"
   }
 }

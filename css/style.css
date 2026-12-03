@@ -359,3 +359,25 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
   .fb__actions { gap: .6rem; }
   .fb__actions .btn { padding: .85rem 1.05rem; font-size: .95rem; }
 }
+
+/* Cookie banner (only shown when the Meta Pixel ID is set) */
+.consent {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  background: var(--navy); color: #dbe6ef;
+  box-shadow: 0 -10px 30px -12px rgba(10, 35, 66, .45);
+  padding: 1rem 0;
+  font-size: .93rem; line-height: 1.5;
+}
+.consent[hidden] { display: none; }
+.consent__inner { display: flex; align-items: center; gap: 1.25rem; }
+.consent__text { margin: 0; flex: 1; }
+.consent__text a { color: #9fd3e3; }
+.consent__actions { display: flex; gap: .6rem; flex-shrink: 0; }
+/* Accept and Reject look the same on purpose: neither choice is pushed. */
+.consent__btn { background: #fff; color: var(--navy); min-width: 7.5rem; }
+.consent__btn:hover { background: var(--ring); color: var(--navy); box-shadow: none; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: #9fd3e3; text-decoration: underline; cursor: pointer; }
+@media (max-width: 680px) {
+  .consent__inner { flex-direction: column; align-items: stretch; gap: .8rem; }
+  .consent__actions .consent__btn { flex: 1; min-width: 0; }
+}

@@ -13,6 +13,12 @@ const EWORLD_REGISTER = 'https://eworld.dxn2u.com/auth/register/distributor/';
 const COUNTRY_LANG = { CY: 'el', GR: 'el', DE: 'de', ES: 'es-ES', IT: 'it', PL: 'pl', HU: 'hu', RO: 'ro', CZ: 'cs' };
 const EWORLD_LANGS = ['en', 'el', 'de', 'es-ES', 'it', 'pl', 'hu', 'ro', 'cs', 'sk', 'bg', 'fr', 'nl', 'pt', 'tr', 'ar'];
 
+// Meta Pixel (dataset) ID from Events Manager. Empty = no pixel and no cookie banner.
+// The pixel only loads after the visitor taps "Accept" in the cookie banner (GDPR / ePrivacy).
+const META_PIXEL_ID = '1517184013592242';
+const CONSENT_KEY = 'rc-consent';
+const CONSENT_DAYS = 180; // ask again after about 6 months
+
 // Interface texts. The translated pages (el/, de/, ...) set window.I18N before this file.
 const T = Object.assign({
   regHint: "Opens DXN eWorld, DXN's official registration site, in your language. If the sponsor code is empty, enter mine: {code}.",
@@ -28,11 +34,129 @@ const T = Object.assign({
   send: 'Send my details',
   okPrivacy: 'Thank you. I received your request and will reply by email.',
   ok: 'Thank you! I received your details and will email you personally soon.',
-  fail: 'Sorry, something went wrong. Please check your connection and try again.'
+  fail: 'Sorry, something went wrong. Please check your connection and try again.',
+  cookieText: 'With your permission, this page uses the Meta Pixel (cookies from Facebook) to measure which ads bring visitors here. Without it, the page works just the same.',
+  cookieAccept: 'Accept',
+  cookieReject: 'Reject',
+  cookieMore: 'Privacy policy',
+  cookieSettings: 'Cookie settings'
 }, window.I18N || {});
 
 (function () {
   'use strict';
+
+  /* ---------- Cookie consent + Meta Pixel ----------
+     Nothing from Meta is loaded until the visitor taps "Accept".
+     "Reject" is just as easy, and "Cookie settings" in the footer changes the choice. */
+  const track = (event, params) => {
+    if (window.fbq && getConsent() === 'granted') window.fbq('track', event, params || {});
+  };
+  function getConsent() {
+    try {
+      const c = JSON.parse(localStorage.getItem(CONSENT_KEY) || 'null');
+      if (c && (c.v === 'granted' || c.v === 'denied') && Date.now() - c.t < CONSENT_DAYS * 864e5) return c.v;
+    } catch (_) { /* storage blocked or bad value */ }
+    return '';
+  }
+  const setConsent = (v) => {
+    try { localStorage.setItem(CONSENT_KEY, JSON.stringify({ v, t: Date.now() })); } catch (_) { /* private mode */ }
+  };
+
+  const loadPixel = () => {
+    if (window.fbq) { window.fbq('consent', 'grant'); return; }
+    /* Meta's standard base code */
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
+  };
+
+  const dropPixelCookies = () => {
+    const host = location.hostname.replace(/^www\./, '');
+    ['_fbp', '_fbc'].forEach((name) => {
+      [host, '.' + host, ''].forEach((d) => {
+        document.cookie = `${name}=; Max-Age=0; path=/` + (d ? `; domain=${d}` : '');
+      });
+    });
+  };
+
+  let banner = null;
+  const showBanner = () => {
+    const pad = () => { document.body.style.paddingBottom = banner.hidden ? '' : banner.offsetHeight + 'px'; };
+    if (banner) { banner.hidden = false; pad(); banner.querySelector('button').focus(); return; }
+    const privacyLink = document.querySelector('a[href$="privacy.html"]');
+    const privacyHref = /privacy\.html$/.test(location.pathname) ? '#cookies'
+      : (privacyLink ? privacyLink.getAttribute('href') + '#cookies' : '#');
+    banner = document.createElement('div');
+    banner.className = 'consent';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', T.cookieSettings);
+    banner.innerHTML = `
+      <div class="wrap consent__inner">
+        <p class="consent__text"></p>
+        <div class="consent__actions">
+          <button type="button" class="btn btn--small consent__btn" data-consent="granted"></button>
+          <button type="button" class="btn btn--small consent__btn" data-consent="denied"></button>
+        </div>
+      </div>`;
+    const text = banner.querySelector('.consent__text');
+    text.textContent = T.cookieText + ' ';
+    const more = document.createElement('a');
+    more.href = privacyHref;
+    more.textContent = T.cookieMore;
+    text.appendChild(more);
+    banner.querySelector('[data-consent="granted"]').textContent = T.cookieAccept;
+    banner.querySelector('[data-consent="denied"]').textContent = T.cookieReject;
+    banner.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-consent]');
+      if (!b) return;
+      const v = b.dataset.consent;
+      const before = getConsent();
+      setConsent(v);
+      banner.hidden = true;
+      pad();
+      if (v === 'granted') loadPixel();
+      else if (before === 'granted') {
+        if (window.fbq) window.fbq('consent', 'revoke');
+        dropPixelCookies();
+      }
+    });
+    document.body.appendChild(banner);
+    pad();
+  };
+
+  if (META_PIXEL_ID) {
+    const choice = getConsent();
+    if (choice === 'granted') loadPixel();
+    else if (!choice) showBanner();
+
+    // "Cookie settings" next to the privacy link in the footer
+    const footerPrivacy = document.querySelector('.footer a[href$="privacy.html"]');
+    if (footerPrivacy) {
+      const settings = document.createElement('button');
+      settings.type = 'button';
+      settings.className = 'linklike';
+      settings.textContent = T.cookieSettings;
+      settings.addEventListener('click', showBanner);
+      footerPrivacy.after(document.createTextNode(' · '), settings);
+    }
+
+    // The privacy page has its own "Cookie settings" button
+    document.querySelectorAll('[data-cookie-settings], [data-cookie-here]').forEach((el) => {
+      el.hidden = false;
+      if (el.matches('[data-cookie-settings]')) el.addEventListener('click', showBanner);
+    });
+
+    // Conversions: tap on "Register on DXN" = Lead
+    const regBtn = document.getElementById('reg-go');
+    if (regBtn) regBtn.addEventListener('click', () => {
+      const sel = document.getElementById('reg-country');
+      track('Lead', { content_name: 'DXN registration', country: sel ? sel.value : '' });
+    });
+  }
 
   /* ---------- Language menu: close on outside click or Escape ---------- */
   const langs = document.querySelector('.langs');
@@ -233,6 +357,7 @@ const T = Object.assign({
       if (!ok) throw new Error('rejected');
 
       form.classList.add('is-sent');
+      if (F.topic.value !== 'privacy') track('Contact', { content_name: 'Contact form' });
       show(F.topic.value === 'privacy'
         ? T.okPrivacy
         : T.ok, 'ok');

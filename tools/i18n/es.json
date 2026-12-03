@@ -137,6 +137,11 @@
     "send": "Enviar mis datos",
     "okPrivacy": "Gracias. He recibido tu solicitud y te responderé por email.",
     "ok": "¡Gracias! He recibido tus datos y pronto te escribiré personalmente.",
-    "fail": "Lo siento, algo ha fallado. Comprueba tu conexión e inténtalo de nuevo."
+    "fail": "Lo siento, algo ha fallado. Comprueba tu conexión e inténtalo de nuevo.",
+    "cookieText": "Con tu permiso, esta página usa el Meta Pixel (cookies de Facebook) para medir qué anuncios traen visitantes aquí. Sin él, la página funciona igual.",
+    "cookieAccept": "Aceptar",
+    "cookieReject": "Rechazar",
+    "cookieMore": "Política de privacidad",
+    "cookieSettings": "Configuración de cookies"
   }
 }

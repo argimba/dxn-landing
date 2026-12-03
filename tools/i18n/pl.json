@@ -137,6 +137,11 @@
     "send": "Wyślij moje dane",
     "okPrivacy": "Dziękuję. Twój wniosek dotarł, odpowiem e-mailem.",
     "ok": "Dziękuję! Twoje dane dotarły, wkrótce napiszę do Ciebie osobiście.",
-    "fail": "Przepraszam, coś poszło nie tak. Sprawdź połączenie i spróbuj ponownie."
+    "fail": "Przepraszam, coś poszło nie tak. Sprawdź połączenie i spróbuj ponownie.",
+    "cookieText": "Za Twoją zgodą ta strona korzysta z Meta Pixel (pliki cookie Facebooka), aby mierzyć, które reklamy przyciągają tu odwiedzających. Bez niego strona działa tak samo.",
+    "cookieAccept": "Akceptuję",
+    "cookieReject": "Odrzucam",
+    "cookieMore": "Polityka prywatności",
+    "cookieSettings": "Ustawienia cookie"
   }
 }
