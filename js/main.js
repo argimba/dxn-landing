@@ -162,6 +162,16 @@ const T = Object.assign({
       const sel = document.getElementById('reg-country');
       track('Lead', { content_name: 'DXN registration', country: sel ? sel.value : '' });
     });
+
+    // Coffee page: each question button the visitor taps = custom event "CoffeeStep",
+    // so Events Manager shows at which question visitors stop.
+    document.querySelectorAll('[data-step]').forEach((a) => {
+      a.addEventListener('click', () => {
+        if (window.fbq && getConsent() === 'granted') {
+          window.fbq('trackCustom', 'CoffeeStep', { step: a.dataset.step, lang: document.documentElement.lang });
+        }
+      });
+    });
   }
 
   /* ---------- Language menu: close on outside click or Escape ---------- */
