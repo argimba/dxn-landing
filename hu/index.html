@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reishi Club: Ganoderma, reishi kávé &amp; Kallow DXN tagi áron | Független DXN tag</title>
-  <meta name="description" content="Rendelj DXN Ganoderma és spirulina étrend-kiegészítőket, Lingzhi kávét, Lion's Mane italokat és Kallow kozmetikumokat tagi áron az országod hivatalos DXN boltjából. Hagyd meg az adataidat, és személyesen segítek csatlakozni.">
+  <title>Ez a lehetőség neked szól, ha ismersz olyanokat, akik minden nap kávét isznak | Reishi Club</title>
+  <meta name="description" content="Idd meg, oszd meg: DXN kávé Ganodermával, ingyenes regisztráció, és egy független DXN tag, aki személyesen segít.">
   <link rel="canonical" href="https://reishiclub.eu/hu/">
   <link rel="alternate" hreflang="en" href="https://reishiclub.eu/">
   <link rel="alternate" hreflang="el" href="https://reishiclub.eu/el/">
@@ -22,8 +22,8 @@
   <!-- Open Graph (Facebook) -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://reishiclub.eu/hu/">
-  <meta property="og:title" content="Reishi Club: Ganoderma, reishi kávé és Kallow tagi áron">
-  <meta property="og:description" content="Független DXN tag. Hagyd meg az adataidat, és segítek taggá válni és rendelni az országod hivatalos DXN boltjából.">
+  <meta property="og:title" content="Ez a lehetőség neked szól, ha ismersz olyanokat, akik minden nap kávét isznak.">
+  <meta property="og:description" content="Idd meg, oszd meg. Ingyenes regisztráció, valódi termékek, és személyesen segítek.">
   <meta property="og:image" content="https://reishiclub.eu/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -32,10 +32,10 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261203c">
+  <link rel="preload" as="image" href="../assets/img/home/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../css/style.css?v=20261211a">
 </head>
-<body>
+<body class="page-home">
   <a class="skip" href="#join">Ugrás az űrlaphoz</a>
 
   <header class="topbar">
@@ -65,218 +65,179 @@
   </header>
 
   <main id="top">
-    <!-- 1. Hero -->
-    <section class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
+    <!-- 1. Opening -->
+    <section class="p-hero" id="s1">
+      <div class="wrap p-hero__grid">
+        <div class="p-hero__copy">
           <p class="eyebrow">Független DXN tag</p>
-          <h1>Légy DXN tag, és fizess tagi árat minden rendelésnél</h1>
-          <p class="lead">Ganoderma és spirulina étrend-kiegészítők, reishi kávé és Kallow kozmetikumok az országod hivatalos DXN boltjából. A regisztráció online történik, és csak néhány percet vesz igénybe.</p>
-          <ul class="hero__reasons">
-            <li>Tagi ár minden rendelésnél, nem egyszeri kedvezmény</li>
-            <li>Nincs kötelező havi vásárlás: csak akkor rendelsz, amikor szeretnél</li>
-            <li>Az országod hivatalos DXN boltjában vásárolsz</li>
-          </ul>
-          <div class="hero__actions">
-            <a class="btn" href="#register">Legyél tag</a>
-            <a class="link-arrow" href="#products">A termékek</a>
-          </div>
-          <p class="hero__countries">Barátoknak Cipruson, Németországban, Spanyolországban, Olaszországban, Lengyelországban, Magyarországon, Romániában és Csehországban.</p>
+          <p class="p-hero__pre">Ez a lehetőség neked szól …</p>
+          <h1>… ha ismersz olyanokat, akik minden nap kávét isznak.</h1>
+          <a class="ask" href="#s2" data-step="1">Igen, ismerek<span class="ask__arrow" aria-hidden="true"></span></a>
         </div>
-        <figure class="hero__media hero__media--video">
-          <video class="js-autovideo" muted loop playsinline preload="auto" poster="../assets/video/dxn-presenter-poster.webp" width="540" height="960" aria-label="Videó: egy nő DXN termékeket mutat be: Reishi Gano, Ganocelium, spirulina, Morinzhi, Reishi Gano Tea, Lingzhi kávé, Lion's Mane kávé és Kallow kozmetikumok. Angolul azt mondja: Szia! Ezek a kedvenc DXN termékeim. Szeretnéd őket tagi áron? Írj nekem!">
-            <source src="../assets/video/dxn-presenter.mp4" type="video/mp4">
-          </video>
-          <button class="video-sound" type="button" aria-pressed="false" hidden>Hang be</button>
-          <button class="video-toggle" type="button" aria-pressed="false" hidden>Szünet</button>
-        </figure>
+        <figure class="p-hero__media"><img src="../assets/img/home/hero.webp" width="540" height="675" fetchpriority="high" alt="A woman holds a pack of DXN Lingzhi Coffee"></figure>
       </div>
     </section>
 
-    <!-- 2. Products -->
-    <section id="products" class="section">
+    <!-- 2. Drink it, share it, bonus -->
+    <section class="p-steps" id="s2">
       <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow">A termékek</p>
-          <h2>Kávék és italok, amelyek rendelésében segítek</h2>
-        </header>
-        <div class="products">
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/lingzhi-black-coffee.webp" width="440" height="440" loading="lazy" alt="DXN Lingzhi Black Coffee csomag"></div>
-            <div class="product__body">
-              <h3>Lingzhi Black Coffee</h3>
-              <p>Instant fekete kávé Ganoderma (reishi) kivonattal. Erős, sötét kávé egyadagos tasakokban.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/lingzhi-coffee-3in1.webp" width="440" height="440" loading="lazy" alt="DXN Lingzhi Coffee 3-in-1 csomag"></div>
-            <div class="product__body">
-              <h3>Lingzhi Coffee 3-in-1</h3>
-              <p>Kávé, tejszínpor és cukor, előre összekeverve Ganoderma kivonattal. Tépd fel a tasakot, önts rá forró vizet, keverd meg.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/lions-mane-coffee.webp" width="440" height="440" loading="lazy" alt="DXN Lion's Mane Coffee doboz"></div>
-            <div class="product__body">
-              <h3>Lion's Mane italok</h3>
-              <p>Lion's Mane Coffee, Lion's Mane Oocha tea és Lion's Mane Lemon Tea, Lion's Mane gombával (süngomba, Hericium erinaceus) készítve.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/cordyceps-coffee.webp" width="440" height="440" loading="lazy" alt="DXN Cordyceps Coffee 3-in-1 csomag"></div>
-            <div class="product__body">
-              <h3>Cordyceps Coffee</h3>
-              <p>Krémes 3 az 1-ben kávé Cordycepsszel. Lágy, tejes, és egy perc alatt kész.</p>
-            </div>
-          </article>
-        </div>
-        <p class="note">A kínálat és az árak az országod hivatalos DXN boltjától függnek.</p>
-      </div>
-    </section>
-
-
-    <!-- Food supplements -->
-    <section id="supplements" class="section section--tint">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow">Étrend-kiegészítők</p>
-          <h2>Ganoderma, spirulina és még több</h2>
-          <p>A DXN leginkább a Ganoderma étrend-kiegészítőiről ismert. Íme néhány a kínálatból, mind tagi áron, amint csatlakozol.</p>
-        </header>
-        <div class="products">
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/reishi-gano-rg.webp" width="440" height="440" loading="lazy" alt="DXN Reishi Gano (RG) kapszulás doboz"></div>
-            <div class="product__body">
-              <h3>Reishi Gano (RG)</h3>
-              <p>Kapszulák a Ganoderma (reishi) terméstestéből. 90 kapszula, egyenként 270&nbsp;mg.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/ganocelium-gl.webp" width="440" height="440" loading="lazy" alt="DXN Ganocelium (GL) kapszulás doboz"></div>
-            <div class="product__body">
-              <h3>Ganocelium (GL)</h3>
-              <p>Kapszulák Ganoderma micéliumból, a gomba gyökérszerű részéből. 90 kapszula, egyenként 450&nbsp;mg.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/spirulina-tablets.webp" width="440" height="440" loading="lazy" alt="DXN Spirulina tablettás doboz"></div>
-            <div class="product__body">
-              <h3>Spirulina</h3>
-              <p>Tabletták spirulinából, egy kékeszöld mikroalgából. 120 tabletta, egyenként 250&nbsp;mg.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/morinzhi.webp" width="440" height="440" loading="lazy" alt="DXN Morinzhi üvegpalack"></div>
-            <div class="product__body">
-              <h3>Morinzhi</h3>
-              <p>Fogyasztásra kész gyümölcsital nonival (Morinda citrifolia). 285&nbsp;ml-es palack.</p>
-            </div>
-          </article>
-        </div>
-        <p class="note">Az étrend-kiegészítők nem helyettesítik a változatos, kiegyensúlyozott étrendet. Használat előtt olvasd el a címkét és az ajánlott napi adagot. Az elérhetőség az országod hivatalos DXN boltjától függ.</p>
-      </div>
-    </section>
-
-
-    <!-- Kallow cosmetics -->
-    <section id="skincare" class="section">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow">Bőr- és testápolás</p>
-          <h2>Kallow kozmetikumok, szintén tagi áron</h2>
-          <p>A tagi ár nem csak a kávéra vonatkozik. A DXN Kallow termékcsaládja arc-, test- és hajápolást is kínál, és minden termék tagi áron kapható, amint csatlakozol.</p>
-        </header>
-        <div class="products products--beauty">
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/kallow-micellar-water.webp" width="440" height="440" loading="lazy" alt="Kallow Micellar Cleansing Tonic Water flakon"></div>
-            <div class="product__body">
-              <h3>Micellar Cleansing Water</h3>
-              <p>Tisztító és tonizáló víz zsályával és varázsmogyoróval, minden bőrtípusra.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/kallow-face-mask.webp" width="440" height="440" loading="lazy" alt="Kallow Hydrating Face Mask tégely"></div>
-            <div class="product__body">
-              <h3>Hydrating Face Mask</h3>
-              <p>Krémes arcmaszk spirulinával és avokádóval, egy nyugodt heti rituáléhoz.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/kallow-body-lotion.webp" width="440" height="440" loading="lazy" alt="Kallow Luxury Aromatic Body Lotion flakon"></div>
-            <div class="product__body">
-              <h3>Luxury Aromatic Body Lotion</h3>
-              <p>Lágy illatú testápoló pumpás flakonban, mindennapi használatra.</p>
-            </div>
-          </article>
-          <article class="product">
-            <div class="product__img"><img src="../assets/img/kallow-pink-glow-mist.webp" width="440" height="440" loading="lazy" alt="Kallow Pink Glow Hair and Body Mist flakon"></div>
-            <div class="product__body">
-              <h3>Pink Glow Hair &amp; Body Mist</h3>
-              <p>Könnyű, illatos permet hajra és testre, aloéval és hialuronsavval.</p>
-            </div>
-          </article>
-        </div>
-        <p class="note">A Kallow termékek elérhetősége az országod hivatalos DXN boltjától függ.</p>
-      </div>
-    </section>
-
-    <!-- 4. How to join -->
-    <section class="section">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow">Hogyan működik?</p>
-          <h2>Három lépés a tagi árig</h2>
-        </header>
-        <ol class="steps">
-          <li>
-            <span class="steps__n">1</span>
-            <h3>Regisztrálj, vagy kérdezz előbb</h3>
-            <p>Regisztrálj online a szponzori linkemmel néhány perc alatt, vagy töltsd ki az űrlapot, ha előbb beszélnél velem.</p>
-          </li>
-          <li>
-            <span class="steps__n">2</span>
-            <h3>Itt vagyok, hogy segítsek</h3>
-            <p>Kérdésed van a termékekről, a regisztrációról vagy az első rendelésről? Személyesen válaszolok, angolul. Magyarul is írhatsz nekem.</p>
-          </li>
-          <li>
-            <span class="steps__n">3</span>
-            <h3>Rendelj tagi áron</h3>
-            <p>Az országod hivatalos DXN boltjában rendelsz, mindig tagi áron.</p>
-          </li>
+        <ol class="p-three">
+          <li><img src="../assets/img/home/drink.webp" width="540" height="340" loading="lazy" alt=""><h2 class="p-three__h">Első lépés: Idd meg!</h2><p class="p-three__b">Próbáld ki, kóstold meg, és érezd az ízbeli különbséget.</p><p>Élvezd a minőségi kávét, amely olyan gombákkal készül, mint a Ganoderma (pecsétviaszgomba).</p></li>
+          <li><img src="../assets/img/home/share.webp" width="540" height="340" loading="lazy" alt=""><h2 class="p-three__h">Második lépés: Oszd meg!</h2><p class="p-three__b">Ha már kipróbáltad, nincs más dolgod, mint elmondani másoknak.</p><p>Ezt amúgy is megtennéd: ha tetszik egy termék vagy szolgáltatás, valószínűleg elmondod a rokonaidnak, barátaidnak, ismerőseidnek.</p></li>
+          <li><img src="../assets/img/home/bonus.webp" width="540" height="340" loading="lazy" alt=""><h2 class="p-three__h">Harmadik lépés: Bónusz!</h2><p class="p-three__b">A DXN bónuszt fizet a termékforgalom után.</p><p>A bónusz a megvásárolt termékekből származik: a sajátjaidból és azokéból, akiket a DXN-hez hoztál. Az összege csak ezektől a vásárlásoktól függ, és nem garantált.</p>
+            <a class="ask" href="#s3" data-step="2">Kell befektetnem?<span class="ask__arrow" aria-hidden="true"></span></a></li>
         </ol>
       </div>
     </section>
 
-    <!-- 5. About DXN -->
-    <section id="about-dxn" class="section section--dark">
-      <div class="wrap company">
-        <div class="company__copy">
-          <p class="eyebrow eyebrow--light">A DXN-ről</p>
-          <h2>Egy gomba köré épült vállalat</h2>
-          <p>A DXN-t 1993-ban alapították Malajziában, a Ganoderma köré: ez a gomba reishi vagy lingzhi néven is ismert.</p>
-          <p>Saját farmjain termeszti a Ganodermát, és saját, GMP-tanúsítvánnyal rendelkező üzemeiben dolgozza fel, a farmtól a kész termékig. A rövid videó minden lépést bemutat: termesztés, labor, gyártás és csomagolás.</p>
-          <p>Ma a DXN több mint 180 piacon árul kávét, élelmiszereket, étrend-kiegészítőket és Kallow kozmetikumokat, minden országban egy hivatalos DXN bolton keresztül.</p>
-          <ul class="facts">
-            <li><strong>1993</strong><span>alapítás Malajziában</span></li>
-            <li><strong>Saját farmok</strong><span>és GMP-tanúsított üzemek</span></li>
-            <li><strong>180+</strong><span>piac világszerte</span></li>
-          </ul>
+    <div class="p-panels">
+    <!-- 3. Investment -->
+    <section class="p-panel" id="s3">
+      <div class="wrap p-panel__grid">
+        <figure class="p-panel__media"><img src="../assets/img/home/invest.webp" width="540" height="405" loading="lazy" alt="DXN products and a cup of coffee on a table"></figure>
+        <div class="p-panel__copy">
+          <span class="p-bar" aria-hidden="true"></span>
+          <h2>Nincs szükség nagy befektetésre.</h2>
+          <p><strong>Nem kell nagy pénzt befektetned.</strong><br>A regisztráció ingyenes.<br>Csak vegyél néhány terméket, hogy kipróbáld.<br>Egy üzlet valódi termékekkel.<br>A bónuszod a termékforgalomból származik.</p>
+          <a class="ask" href="#s4" data-step="3">Én is meg tudom csinálni?<span class="ask__arrow" aria-hidden="true"></span></a>
         </div>
-        <figure class="company__video">
+      </div>
+    </section>
+
+    <!-- 4. Can I do it -->
+    <section class="p-panel p-panel--flip" id="s4">
+      <div class="wrap p-panel__grid">
+        <figure class="p-panel__media"><img src="../assets/img/home/cando.webp" width="540" height="405" loading="lazy" alt="A woman smiles and shows a DXN product"></figure>
+        <div class="p-panel__copy">
+          <span class="p-bar" aria-hidden="true"></span>
+          <h2>Igen, meg tudod.</h2>
+          <p><strong>Már csináltad: ha valami tetszik, elmondod a barátaidnak.</strong><br>Csak a történetedet kell elmondanod.<br>Miért iszod ezt a kávét?<br>Miért kezdted el?<br>Ennyi az egész.<br>Oszd meg a történetedet, oszd meg a tapasztalatodat.</p>
+          <a class="ask" href="#s5" data-step="4">Biztos, hogy működik?<span class="ask__arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Does it work -->
+    <section class="p-panel" id="s5">
+      <div class="wrap p-panel__grid">
+        <figure class="p-panel__media company__video">
           <video id="company-video" class="js-autovideo" muted loop playsinline preload="none" poster="../assets/video/dxn-company-poster.webp" width="540" height="676" aria-label="Videó: hogyan termeszti a DXN a Ganodermát és hogyan készülnek a termékei, a farmtól a csomagolásig">
             <source src="../assets/video/dxn-company.mp4" type="video/mp4">
           </video>
           <button class="video-toggle" type="button" aria-pressed="false" hidden>Szünet</button>
           <figcaption>Videó: DXN</figcaption>
         </figure>
+        <div class="p-panel__copy">
+          <span class="p-bar" aria-hidden="true"></span>
+          <h2>A DXN 1993 óta csinálja.</h2>
+          <p><strong>Több mint 30 éve, több mint 180 piacon.</strong><br>A Ganodermát saját farmjain termeszti, és termékeit saját, GMP-tanúsítvánnyal rendelkező üzemeiben gyártja.</p>
+          <p>Tőlem képzést és anyagokat kapsz az induláshoz.</p>
+          <a class="ask" href="#s6" data-step="5">Mennyi időt vesz igénybe?<span class="ask__arrow" aria-hidden="true"></span></a>
+        </div>
       </div>
     </section>
 
-    <!-- Register online -->
+    <!-- Company videos on YouTube (load only when tapped) -->
+    <section class="p-videos" id="videos">
+      <div class="wrap">
+        <p class="eyebrow">Videók</p>
+        <h2>Ismerd meg a DXN-t</h2>
+        <ul class="yt-grid">
+          <li class="yt">
+            <button class="yt__btn" type="button" data-yt="Ths7JDQI9e0" aria-label="Videó lejátszása: The true story of DXN">
+              <img src="../assets/img/home/video1.webp" width="540" height="304" loading="lazy" alt="">
+              <span class="yt__play" aria-hidden="true"></span>
+            </button>
+            <p class="yt__title">A DXN igaz története</p>
+          </li>
+          <li class="yt">
+            <button class="yt__btn" type="button" data-yt="ixHQIrwuBU0" aria-label="Videó lejátszása: A visit to a DXN farm">
+              <img src="../assets/img/home/video2.webp" width="540" height="304" loading="lazy" alt="">
+              <span class="yt__play" aria-hidden="true"></span>
+            </button>
+            <p class="yt__title">Látogatás egy DXN farmon</p>
+          </li>
+          <li class="yt">
+            <button class="yt__btn" type="button" data-yt="1-o78zhKbHU" aria-label="Videó lejátszása: One World, One Market, One Family">
+              <img src="../assets/img/home/video3.webp" width="540" height="304" loading="lazy" alt="">
+              <span class="yt__play" aria-hidden="true"></span>
+            </button>
+            <p class="yt__title">Egy világ, egy piac, egy család</p>
+          </li>
+          <li class="yt">
+            <button class="yt__btn" type="button" data-yt="Yl1m-71k7WA" aria-label="Videó lejátszása: DXN is growing day by day">
+              <img src="../assets/img/home/video4.webp" width="540" height="304" loading="lazy" alt="">
+              <span class="yt__play" aria-hidden="true"></span>
+            </button>
+            <p class="yt__title">A DXN napról napra nő</p>
+          </li>
+        </ul>
+        <p class="note">A videók a YouTube-ról játszódnak le. Semmi sem töltődik be a YouTube-ról, amíg nem koppintasz egy videóra.</p>
+      </div>
+    </section>
+
+    <!-- 6. Time -->
+    <section class="p-panel p-panel--flip" id="s6">
+      <div class="wrap p-panel__grid">
+        <figure class="p-panel__media"><img src="../assets/img/home/time.webp" width="540" height="405" loading="lazy" alt="Ganoderma mushrooms growing"></figure>
+        <div class="p-panel__copy">
+          <span class="p-bar" aria-hidden="true"></span>
+          <h2>A te időd, a te döntésed.</h2>
+          <p><strong>Csak rajtad múlik.</strong><br>Én megosztom az információkat ezekről a termékekről és erről a lehetőségről.<br>Minél több embernek szólsz, annál többen ismerik meg a termékeket.</p>
+          <p><strong>Idd meg, oszd meg.</strong></p>
+          <p>Ez a módszer. Egyszerű és könnyű.<br>Meg tudod csinálni.</p>
+          <a class="ask" href="#s7" data-step="6">Mi a következő lépés?<span class="ask__arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- 7. The small decision -->
+    <section class="p-decide" id="s7">
+      <div class="wrap">
+        <div class="p-decide__box">
+          <span class="p-bar" aria-hidden="true"></span>
+          <h2><span>Most csak egyetlen egyszerű döntést kell meghoznod:</span> Kipróbálnál egy másfajta kávét?</h2>
+        </div>
+        <div class="p-decide__actions">
+          <a class="btn btn--ghost" href="#join" data-step="7-talk">Igen, beszéljünk róla!</a>
+          <a class="btn" href="#register" data-step="7-start">Kezdd el most</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Me. PLACEHOLDER: photo and name still to come -->
+    <section class="p-me" id="s8">
+      <div class="wrap p-me__grid">
+        <figure class="p-me__photo p-me__photo--placeholder"><img src="../assets/logo-mark.svg" width="120" height="108" alt=""></figure>
+        <div>
+          <h3>Segítek neked:</h3>
+          <p class="p-me__name"><span class="todo">[A neved]</span></p>
+          <h3>Lépjünk kapcsolatba:</h3>
+          <p class="p-me__links">Email: <a href="mailto:info@reishiclub.eu">info@reishiclub.eu</a><br>Facebook: <a href="https://www.facebook.com/reishiclub" target="_blank" rel="noopener">facebook.com/reishiclub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important warning -->
+    <section class="p-warn">
+      <div class="wrap">
+        <div class="p-warn__box">
+          <h3>Fontos figyelmeztetés!</h3>
+          <p><strong>Két dologban tudok segíteni:</strong></p>
+          <ol>
+            <li>Ha bármilyen kérdésed van erről a lehetőségről, bármikor kérdezhetsz, és válaszolok.</li>
+            <li>Ha szükséged van rám, mentorállak, és anyagokat, videókat adok az új partnereknek.</li>
+          </ol>
+          <p><em>Csak egy dologban nem tudok segíteni: helyetted megkérdezni a barátaidat, érdekli-e őket egy globális üzleti lehetőség, amely ingyenes regisztrációval kezdődik.</em></p>
+        </div>
+      </div>
+    </section>
+
     <section id="register" class="section section--register">
       <div class="wrap register">
         <div>
-          <p class="eyebrow eyebrow--light">Online regisztráció</p>
+          <p class="eyebrow eyebrow--light">Kezdd el most</p>
           <h2>Legyél tag néhány perc alatt</h2>
           <p>Válaszd ki az országod, és regisztrálj a DXN hivatalos oldalán. Automatikusan hozzám kapcsolódsz, mint szponzorodhoz, így bármikor segíthetek, ha szükséged van rá.</p>
         </div>
@@ -307,11 +268,10 @@
       </div>
     </section>
 
-    <!-- 6. Form -->
     <section id="join" class="section section--form">
       <div class="wrap form-wrap">
         <header class="section__head">
-          <p class="eyebrow">Előbb beszélnél?</p>
+          <p class="eyebrow">Előbb beszéljünk</p>
           <h2>Kérdezz bármit</h2>
           <p>Hagyd meg az adataidat, és személyesen válaszolok e-mailben, általában egy-két napon belül.</p>
         </header>
@@ -379,7 +339,6 @@
         </form>
       </div>
     </section>
-    <!-- Facebook -->
     <section id="facebook" class="section section--fb">
       <div class="wrap fb">
         <div class="fb__copy">
@@ -393,9 +352,9 @@
         </div>
       </div>
     </section>
+    <p class="wrap more-link"><a class="link-arrow" href="../products/">Az összes termék</a></p>
   </main>
 
-  <!-- 7. Footer -->
   <footer class="footer">
     <div class="wrap footer__inner">
       <p><strong>Független DXN tag. Ez nem a DXN hivatalos weboldala.</strong></p>
@@ -406,6 +365,6 @@
   </footer>
 
   <script>window.I18N = {"regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.", "pause": "Szünet", "play": "Lejátszás", "soundOn": "Hang be", "soundOff": "Hang ki", "errName": "Add meg a teljes neved.", "errEmail": "Adj meg egy érvényes e-mail-címet.", "errConsent": "Jelöld be a négyzetet, hogy felvehessem veled a kapcsolatot.", "notConnected": "Az űrlap még nincs bekötve. Kérlek, próbáld újra később.", "sending": "Küldés…", "send": "Adataim elküldése", "okPrivacy": "Köszönöm. Megkaptam a kérésedet, és e-mailben válaszolok.", "ok": "Köszönöm! Megkaptam az adataidat, és hamarosan személyesen írok neked.", "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra.", "cookieText": "A hozzájárulásoddal ez az oldal a Meta Pixelt (a Facebook sütijeit) használja annak mérésére, hogy mely hirdetések hoznak ide látogatókat. Nélküle az oldal ugyanúgy működik.", "cookieAccept": "Elfogadom", "cookieReject": "Elutasítom", "cookieMore": "Adatvédelmi szabályzat", "cookieSettings": "Süti-beállítások"};</script>
-  <script src="../js/main.js?v=20261203f" defer></script>
+  <script src="../js/main.js?v=20261211a" defer></script>
 </body>
 </html>
