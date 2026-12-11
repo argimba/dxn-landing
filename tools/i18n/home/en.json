@@ -50,6 +50,14 @@
     "warn3": "There's only one thing I can't help you with: asking your friends, instead of you, whether they're interested in a global business opportunity that starts with free registration.",
     "more_link": ">See all products<",
     "eyebrow_start": ">Start now</p>",
-    "eyebrow_talk": ">Talk to me first</p>"
+    "eyebrow_talk": ">Talk to me first</p>",
+    "vid_eyebrow": ">Videos</p>",
+    "vid_h2": ">Get to know DXN</h2>",
+    "vid_note": "The videos play from YouTube. Nothing loads from YouTube until you tap a video.",
+    "vid1": ">The true story of DXN<",
+    "vid2": ">A visit to a DXN farm<",
+    "vid3": ">One World, One Market, One Family<",
+    "vid4": ">DXN is growing day by day<",
+    "vid_play": "aria-label=\"Play the video:"
   }
 }

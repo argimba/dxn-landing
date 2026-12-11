@@ -264,6 +264,24 @@ const T = Object.assign({
     update();
   }
 
+  /* ---------- YouTube videos: nothing loads from YouTube until the visitor taps one ----------
+     Then the player comes from youtube-nocookie.com (YouTube's privacy-enhanced mode). */
+  document.querySelectorAll('.yt__btn[data-yt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.yt;
+      if (!/^[\w-]{11}$/.test(id)) return;
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      frame.title = btn.getAttribute('aria-label') || 'YouTube video';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.loading = 'lazy';
+      btn.replaceWith(frame);
+      frame.focus();
+      track('ViewContent', { content_name: 'YouTube ' + id });
+    });
+  });
+
   /* ---------- Videos (hero + company): muted, play only while visible ---------- */
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('video.js-autovideo').forEach((video) => {
