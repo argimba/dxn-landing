@@ -88,6 +88,8 @@ def build(lang, page, src):
     # Relative links and files move one folder down (el/...), so they gain '../'.
     out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|data:)([^"]*)"',
                  lambda m: f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
+    # Except the home page's link to the catalog, which stays in the same language.
+    out = out.replace('<a class="link-arrow" href="../products/">', '<a class="link-arrow" href="products/">')
 
     js = json.dumps(data['js'], ensure_ascii=False)
     out, n = re.subn(r'(  <script src="(?:\.\./)+js/main\.js[^"]*" defer></script>)',
