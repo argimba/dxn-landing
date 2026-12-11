@@ -229,7 +229,7 @@ const T = Object.assign({
     const pageEworldLang = pageLang === 'es' ? 'es-ES' : (pageLang !== 'en' && EWORLD_LANGS.includes(pageLang) ? pageLang : '');
     const linkFor = (c) => {
       const lang = pageEworldLang || COUNTRY_LANG[c] || browserEworldLang();
-      return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
+      return `${EWORLD_REGISTER}?sponsor_code=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
     };
 
     // Hero line "For friends in Cyprus, Germany, ..." lists the EU countries. A visitor from a newer
