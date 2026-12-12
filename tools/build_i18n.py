@@ -30,7 +30,7 @@ LANGS = ['el', 'de', 'es', 'it', 'pl', 'hu', 'ro', 'cs']
 
 
 SHOP_EN = 'https://wellness.dxnshop.gr/dxnshop/webphp/en/'
-SHOP_LANGS = {'el'}
+SHOP_LANGS = set()  # every page opens the English e-shop, as asked
 
 
 def in_folder(v, page):
@@ -92,7 +92,7 @@ def build(lang, page, src):
     # Relative links and files move one folder down (el/...), so they gain '../'.
     out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|data:)([^"]*)"',
                  lambda m: f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
-    # The DXN e-shop is in English and Greek only: Greek pages open its Greek version.
+    # The DXN e-shop is in English and Greek. Languages listed in SHOP_LANGS open their own version.
     if lang in SHOP_LANGS:
         out = out.replace(SHOP_EN, SHOP_EN.replace('/en/', f'/{lang}/'))
 
