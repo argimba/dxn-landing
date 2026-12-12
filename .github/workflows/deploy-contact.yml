@@ -1,0 +1,63 @@
+# Uploads server/contact.php to the Pointer hosting by FTP (over TLS) and checks that it answers.
+# config.php is never uploaded from here: it holds the private settings and stays only on the hosting.
+#
+# Needs these repository secrets (Settings > Secrets and variables > Actions):
+#   FTP_HOST      e.g. ftp.reishiclub.eu
+#   FTP_USER      the hosting's FTP user name
+#   FTP_PASSWORD  the hosting's FTP password
+#   FTP_DIR       folder that serves ipv4.reishiclub.eu, e.g. httpdocs
+name: Deploy contact form handler
+
+on:
+  push:
+    branches: [main, claude/adoring-bell-b7xbwg]
+    paths: [server/contact.php, .github/workflows/deploy-contact.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy-contact
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the PHP file
+        run: php -l server/contact.php
+
+      - name: Upload contact.php
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: |
+          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "::error::FTP secrets are missing. Add FTP_HOST, FTP_USER, FTP_PASSWORD and FTP_DIR in the repository settings."
+            exit 1
+          fi
+          dir="${FTP_DIR#/}"; dir="${dir%/}"
+          # Keep a copy of the version that is online now, then upload the new one.
+          curl -sS --ssl-reqd --user "$FTP_USER:$FTP_PASSWORD" \
+            "ftp://$FTP_HOST/${dir:+$dir/}contact.php" -o contact.previous.php || true
+          curl -sS --ssl-reqd --ftp-create-dirs --user "$FTP_USER:$FTP_PASSWORD" \
+            -T server/contact.php "ftp://$FTP_HOST/${dir:+$dir/}contact.php"
+          echo "Uploaded contact.php to ${dir:-the FTP root}."
+
+      - name: Keep the previous version for 30 days, in case we need to roll back
+        uses: actions/upload-artifact@v4
+        with:
+          name: contact-previous
+          path: contact.previous.php
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Check that the form endpoint answers
+        run: |
+          sleep 5
+          body=$(curl -sS -m 20 https://ipv4.reishiclub.eu/contact.php || true)
+          echo "$body"
+          echo "$body" | grep -q '"ok":true' || { echo "::error::The endpoint did not answer as expected."; exit 1; }
