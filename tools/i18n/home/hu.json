@@ -58,6 +58,16 @@
     "vid2": ">Látogatás egy DXN farmon<",
     "vid3": ">Egy világ, egy piac, egy család<",
     "vid4": ">A DXN napról napra nő<",
-    "vid_play": "aria-label=\"Videó lejátszása:"
+    "vid_play": "aria-label=\"Videó lejátszása:",
+    "cof_eyebrow": ">A kávék</p>",
+    "cof_h2": ">Melyik kávét próbálod ki először?</h2>",
+    "cof_lead": ">Mindegyik gombákkal vagy növényekkel készül, például Ganodermával. Válassz ízlés szerint.</p>",
+    "cof1": ">Őrölt, egyetlen termőhelyről származó Arabica kávé Etiópia hegyvidékéről, Ganodermával. Gazdag aroma és összetett íz.</p>",
+    "cof2": ">Instant kávé tejszínporral, cukorral és Ganoderma-porral. Elbűvölő íz és friss aroma.</p>",
+    "cof3": ">Instant kávé Cordyceps-porral. Gazdag aroma és nagyon jellegzetes íz.</p>",
+    "cof4": ">Aromás kávé Lion's Mane gombaporral. Melegen vagy hidegen is fogyasztható.</p>",
+    "cof5": ">Instant kávé ginzenggel, macával (Lepidium meyenii), Ganodermával, tejszínporral és cukorral.</p>",
+    "cof_note": ">A legtöbb 20 darab 21 g-os tasakot tartalmazó dobozban vagy zacskóban kapható. A kínálat és az árak országonként eltérnek.</p>",
+    "shop_btn": ">Az összes termék a webáruházban</a>"
   }
 }

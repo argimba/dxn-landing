@@ -29,6 +29,10 @@ BASE = 'https://reishiclub.eu/'
 LANGS = ['el', 'de', 'es', 'it', 'pl', 'hu', 'ro', 'cs']
 
 
+SHOP_EN = 'https://wellness.dxnshop.gr/dxnshop/webphp/en/'
+SHOP_LANGS = {'el'}
+
+
 def in_folder(v, page):
     """A piece's links to files in the root, as written in a page inside a folder."""
     return v.replace('href="privacy.html"', 'href="../privacy.html"') if page else v
@@ -88,8 +92,9 @@ def build(lang, page, src):
     # Relative links and files move one folder down (el/...), so they gain '../'.
     out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|data:)([^"]*)"',
                  lambda m: f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
-    # Except the home page's link to the catalog, which stays in the same language.
-    out = out.replace('<a class="link-arrow" href="../products/">', '<a class="link-arrow" href="products/">')
+    # The DXN e-shop is in English and Greek only: Greek pages open its Greek version.
+    if lang in SHOP_LANGS:
+        out = out.replace(SHOP_EN, SHOP_EN.replace('/en/', f'/{lang}/'))
 
     js = json.dumps(data['js'], ensure_ascii=False)
     out, n = re.subn(r'(  <script src="(?:\.\./)+js/main\.js[^"]*" defer></script>)',

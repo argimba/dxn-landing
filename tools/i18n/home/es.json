@@ -58,6 +58,16 @@
     "vid2": ">Visita a una granja de DXN<",
     "vid3": ">Un mundo, un mercado, una familia<",
     "vid4": ">DXN crece día a día<",
-    "vid_play": "aria-label=\"Reproducir el vídeo:"
+    "vid_play": "aria-label=\"Reproducir el vídeo:",
+    "cof_eyebrow": ">Los cafés</p>",
+    "cof_h2": ">¿Qué café vas a probar primero?</h2>",
+    "cof_lead": ">Todos se hacen con hongos o plantas como el Ganoderma. Elige por el sabor.</p>",
+    "cof1": ">Café Arabica molido de origen único, de las tierras altas de Etiopía, con Ganoderma. Aroma intenso y sabor complejo.</p>",
+    "cof2": ">Café instantáneo con crema, azúcar y polvo de Ganoderma. Un sabor encantador y un aroma fresco.</p>",
+    "cof3": ">Café instantáneo con polvo de Cordyceps. Aroma intenso y un sabor muy característico.</p>",
+    "cof4": ">Café aromático con polvo del hongo Lion's Mane. Se sirve caliente o frío.</p>",
+    "cof5": ">Café instantáneo con ginseng, maca (Lepidium meyenii), Ganoderma, crema y azúcar.</p>",
+    "cof_note": ">La mayoría vienen en cajas o bolsas de 20 sobres de 21 g. La gama y los precios dependen de tu país.</p>",
+    "shop_btn": ">Ver todos los productos en la tienda online</a>"
   }
 }
