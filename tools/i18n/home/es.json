@@ -68,6 +68,9 @@
     "cof4": ">Café aromático con polvo del hongo Lion's Mane. Se sirve caliente o frío.</p>",
     "cof5": ">Café instantáneo con ginseng, maca (Lepidium meyenii), Ganoderma, crema y azúcar.</p>",
     "cof_note": ">La mayoría vienen en cajas o bolsas de 20 sobres de 21 g. La gama y los precios dependen de tu país.</p>",
-    "shop_btn": ">Ver todos los productos en la tienda online</a>"
+    "shop_btn": ">Ver todos los productos en la tienda online</a>",
+    "al_h2": "<h2>Sobre DXN</h2>",
+    "al_p": ">Quién es DXN y dónde están sus oficinas en cada país.</p>",
+    "al_btn": ">DXN y sus oficinas</a>"
   }
 }

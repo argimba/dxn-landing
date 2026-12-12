@@ -129,7 +129,20 @@
     "fb_follow": "<span>Urmărește</span>",
     "fb_hint": ">Se deschide într-o filă nouă. Pe Facebook, apasă „Urmărește”.</p>",
     "f_phone": ">Număr de WhatsApp <span",
-    "f_phone_hint": ">Cu prefixul țării (de exemplu +40), dacă vrei să vorbim și pe WhatsApp.</p>"
+    "f_phone_hint": ">Cu prefixul țării (de exemplu +40), dacă vrei să vorbim și pe WhatsApp.</p>",
+    "of_title": ">Birourile DXN din Europa</h2>",
+    "of_lead": ">DXN are propriul birou și magazin în fiecare țară. Iată adresele din țările acestui site.</p>",
+    "of_note": ">Adresele se pot schimba. Înainte să mergi, verifică programul cu biroul sau întreabă-mă.</p>",
+    "of_map": ">Deschide în Google Maps</a>",
+    "of_back": "href=\"#join\">Întreabă-mă orice</a>",
+    "of_c_gr": "office__country\">Grecia</h3>",
+    "of_c_de": "office__country\">Germania</h3>",
+    "of_c_it": "office__country\">Italia</h3>",
+    "of_c_es": "office__country\">Spania</h3>",
+    "of_c_pl": "office__country\">Polonia</h3>",
+    "of_c_hu": "office__country\">Ungaria</h3>",
+    "of_c_ro": "office__country\">România</h3>",
+    "of_c_cz": "office__country\">Cehia</h3>"
   },
   "js": {
     "regHint": "Deschide DXN eWorld, site-ul oficial de înscriere DXN, în limba ta. Dacă codul de sponsor este gol, scrie-l pe al meu: {code}.",

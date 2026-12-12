@@ -126,6 +126,19 @@
     "fb_follow": "<span>Follow</span>",
     "fb_hint": ">Opens in a new tab. On Facebook, tap “Follow”.</p>",
     "f_phone": ">WhatsApp number <span",
-    "f_phone_hint": ">With country code (for example +30 or +49), if you'd also like to chat on WhatsApp.</p>"
+    "f_phone_hint": ">With country code (for example +30 or +49), if you'd also like to chat on WhatsApp.</p>",
+    "of_title": ">DXN offices in Europe</h2>",
+    "of_lead": ">DXN has its own office and shop in each country. Here are the addresses in the countries of this site.</p>",
+    "of_note": ">The addresses can change. Before you visit, check the opening hours with the office, or ask me.</p>",
+    "of_map": ">Open in Google Maps</a>",
+    "of_back": "href=\"#join\">Ask me anything</a>",
+    "of_c_gr": "office__country\">Greece</h3>",
+    "of_c_de": "office__country\">Germany</h3>",
+    "of_c_it": "office__country\">Italy</h3>",
+    "of_c_es": "office__country\">Spain</h3>",
+    "of_c_pl": "office__country\">Poland</h3>",
+    "of_c_hu": "office__country\">Hungary</h3>",
+    "of_c_ro": "office__country\">Romania</h3>",
+    "of_c_cz": "office__country\">Czech Republic</h3>"
   }
 }

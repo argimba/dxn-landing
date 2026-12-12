@@ -129,7 +129,20 @@
     "fb_follow": "<span>Sledovat</span>",
     "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>",
     "f_phone": ">Číslo na WhatsApp <span",
-    "f_phone_hint": ">S předvolbou země (například +420), pokud si chcete psát i přes WhatsApp.</p>"
+    "f_phone_hint": ">S předvolbou země (například +420), pokud si chcete psát i přes WhatsApp.</p>",
+    "of_title": ">Kanceláře DXN v Evropě</h2>",
+    "of_lead": ">DXN má v každé zemi vlastní kancelář a obchod. Zde jsou adresy v zemích tohoto webu.</p>",
+    "of_note": ">Adresy se mohou změnit. Před návštěvou si ověřte otevírací dobu v kanceláři, nebo se zeptejte mě.</p>",
+    "of_map": ">Otevřít v Mapách Google</a>",
+    "of_back": "href=\"#join\">Zeptejte se mě na cokoli</a>",
+    "of_c_gr": "office__country\">Řecko</h3>",
+    "of_c_de": "office__country\">Německo</h3>",
+    "of_c_it": "office__country\">Itálie</h3>",
+    "of_c_es": "office__country\">Španělsko</h3>",
+    "of_c_pl": "office__country\">Polsko</h3>",
+    "of_c_hu": "office__country\">Maďarsko</h3>",
+    "of_c_ro": "office__country\">Rumunsko</h3>",
+    "of_c_cz": "office__country\">Česko</h3>"
   },
   "js": {
     "regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.",

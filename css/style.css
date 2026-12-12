@@ -538,3 +538,23 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
   .p-hero__copy { grid-column: auto; padding-top: .5rem; }
 }
 .field__hint { font-size: .85rem; color: var(--muted); margin: .35rem 0 0; }
+
+/* ---------- About DXN: offices per country (products page) ---------- */
+.offices { margin-top: clamp(3rem, 7vw, 5rem); scroll-margin-top: 80px; }
+.offices__title { margin-bottom: .4em; }
+.offices__lead { max-width: 40em; color: #f0e5db; }
+.offices__grid { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; }
+.office { border-top: 2px solid rgba(159, 211, 227, .45); padding-top: .9rem; }
+.office__country { color: #fff; font-size: 1.1rem; margin: 0 0 .5rem; }
+.office__addr { font-style: normal; color: #f0e5db; font-size: .95rem; line-height: 1.5; }
+.office__addr + .office__addr { margin-top: 1rem; }
+.office__addr strong { color: #fff; font-weight: 600; }
+.office__addr a { color: #9fd3e3; }
+.offices__note { margin-top: 2rem; font-size: .88rem; color: #d6c2b2; }
+.offices__back { margin-top: 1.5rem; }
+
+/* ---------- Home: small link to About DXN, low on the page ---------- */
+.about-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2.5rem; }
+.about-link__copy { flex: 1 1 22rem; }
+.about-link__copy h2 { margin-bottom: .35em; }
+.about-link__copy p { margin: 0; }

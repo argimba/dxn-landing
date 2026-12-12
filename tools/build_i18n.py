@@ -90,8 +90,10 @@ def build(lang, page, src):
     out = out.replace(f'hreflang="{lang}" lang="{lang}">', f'hreflang="{lang}" lang="{lang}" aria-current="page">')
 
     # Relative links and files move one folder down (el/...), so they gain '../'.
+    # Except the home page's links to its own catalog: el/index.html -> el/products/.
     out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|data:)([^"]*)"',
-                 lambda m: f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
+                 lambda m: m.group(0) if not page and m.group(2).startswith('products/')
+                 else f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
     # The DXN e-shop is in English and Greek. Languages listed in SHOP_LANGS open their own version.
     if lang in SHOP_LANGS:
         out = out.replace(SHOP_EN, SHOP_EN.replace('/en/', f'/{lang}/'))

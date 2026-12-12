@@ -129,7 +129,20 @@
     "fb_follow": "<span>Obserwuj</span>",
     "fb_hint": ">Otwiera się w nowej karcie. Na Facebooku kliknij „Obserwuj”.</p>",
     "f_phone": ">Numer WhatsApp <span",
-    "f_phone_hint": ">Z numerem kierunkowym kraju (na przykład +48), jeśli chcesz porozmawiać też na WhatsAppie.</p>"
+    "f_phone_hint": ">Z numerem kierunkowym kraju (na przykład +48), jeśli chcesz porozmawiać też na WhatsAppie.</p>",
+    "of_title": ">Biura DXN w Europie</h2>",
+    "of_lead": ">DXN ma własne biuro i sklep w każdym kraju. Oto adresy w krajach tej strony.</p>",
+    "of_note": ">Adresy mogą się zmienić. Przed wizytą sprawdź godziny otwarcia w biurze albo zapytaj mnie.</p>",
+    "of_map": ">Otwórz w Mapach Google</a>",
+    "of_back": "href=\"#join\">Zapytaj mnie o cokolwiek</a>",
+    "of_c_gr": "office__country\">Grecja</h3>",
+    "of_c_de": "office__country\">Niemcy</h3>",
+    "of_c_it": "office__country\">Włochy</h3>",
+    "of_c_es": "office__country\">Hiszpania</h3>",
+    "of_c_pl": "office__country\">Polska</h3>",
+    "of_c_hu": "office__country\">Węgry</h3>",
+    "of_c_ro": "office__country\">Rumunia</h3>",
+    "of_c_cz": "office__country\">Czechy</h3>"
   },
   "js": {
     "regHint": "Otwiera DXN eWorld, oficjalną stronę rejestracji DXN, w Twoim języku. Jeśli pole kodu sponsora jest puste, wpisz mój: {code}.",

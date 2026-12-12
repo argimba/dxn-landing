@@ -129,7 +129,20 @@
     "fb_follow": "<span>Folgen</span>",
     "fb_hint": ">Öffnet sich in einem neuen Tab. Tippe dort auf „Folgen“.</p>",
     "f_phone": ">WhatsApp-Nummer <span",
-    "f_phone_hint": ">Mit Ländervorwahl (zum Beispiel +49), wenn du auch über WhatsApp schreiben möchtest.</p>"
+    "f_phone_hint": ">Mit Ländervorwahl (zum Beispiel +49), wenn du auch über WhatsApp schreiben möchtest.</p>",
+    "of_title": ">DXN-Büros in Europa</h2>",
+    "of_lead": ">DXN hat in jedem Land ein eigenes Büro und einen eigenen Shop. Hier sind die Adressen in den Ländern dieser Seite.</p>",
+    "of_note": ">Die Adressen können sich ändern. Prüfe vor deinem Besuch die Öffnungszeiten beim Büro oder frag mich.</p>",
+    "of_map": ">In Google Maps öffnen</a>",
+    "of_back": "href=\"#join\">Frag mich, was du willst</a>",
+    "of_c_gr": "office__country\">Griechenland</h3>",
+    "of_c_de": "office__country\">Deutschland</h3>",
+    "of_c_it": "office__country\">Italien</h3>",
+    "of_c_es": "office__country\">Spanien</h3>",
+    "of_c_pl": "office__country\">Polen</h3>",
+    "of_c_hu": "office__country\">Ungarn</h3>",
+    "of_c_ro": "office__country\">Rumänien</h3>",
+    "of_c_cz": "office__country\">Tschechien</h3>"
   },
   "js": {
     "regHint": "Öffnet DXN eWorld, die offizielle Anmeldeseite von DXN, in deiner Sprache. Wenn das Feld für den Sponsor-Code leer ist, gib meinen ein: {code}.",
