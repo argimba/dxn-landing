@@ -521,3 +521,19 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
 .p-coffees__cta { text-align: center; margin: 2rem 0 0; }
 @media (max-width: 980px) { .products--five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 820px) { .products--five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Home hero: the cup from DXN's coffee brochure fills the section, the question sits on the right */
+.p-hero { position: relative; background: #a98b7c; color: #fff; }
+.p-hero__media { position: absolute; inset: 0; margin: 0; }
+.p-hero__media img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: 15% 50%; }
+.p-hero__grid { position: static; min-height: clamp(460px, 44vw, 640px); }
+.p-hero__copy { grid-column: 2; position: relative; z-index: 1; }
+.p-hero .eyebrow { color: #f8ece3; }
+.p-hero__pre, .p-hero h1 { color: #fff; text-shadow: 0 2px 22px rgba(74, 44, 30, .5); }
+@media (max-width: 820px) {
+  .p-hero { background: linear-gradient(180deg, #a98b7c, #8f6c5b); }
+  .p-hero__media { position: relative; inset: auto; order: -1; margin: 0 calc(-1 * var(--pad)); }
+  .p-hero__media img { height: 280px; object-position: 12% 50%; }
+  .p-hero__grid { min-height: 0; }
+  .p-hero__copy { grid-column: auto; padding-top: .5rem; }
+}
