@@ -128,8 +128,8 @@
     "f_phone": ">WhatsApp number <span",
     "f_phone_hint": ">With country code (for example +30 or +49), if you'd also like to chat on WhatsApp.</p>",
     "of_title": ">DXN offices in Europe</h2>",
-    "of_lead": ">DXN has its own office and shop in each country. Here are the addresses in the countries of this site.</p>",
-    "of_note": ">The addresses can change. Before you visit, check the opening hours with the office, or ask me.</p>",
+    "of_lead": ">The official DXN offices that serve the countries of this site.</p>",
+    "of_note": ">From DXN Europe's official site. Addresses can change, so check the opening hours before you visit, or ask me. <a",
     "of_map": ">Open in Google Maps</a>",
     "of_back": "href=\"#join\">Ask me anything</a>",
     "of_c_gr": "office__country\">Greece</h3>",
@@ -139,6 +139,9 @@
     "of_c_pl": "office__country\">Poland</h3>",
     "of_c_hu": "office__country\">Hungary</h3>",
     "of_c_ro": "office__country\">Romania</h3>",
-    "of_c_cz": "office__country\">Czech Republic</h3>"
+    "of_c_cz": "office__country\">Czech Republic</h3>",
+    "of_sc": "office__tag\">Service center</span>",
+    "of_online": "office__tag\">Serves Germany: online orders and enquiries</span>",
+    "of_c_cy": "office__country\">Cyprus</h3>"
   }
 }

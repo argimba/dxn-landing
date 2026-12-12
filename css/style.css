@@ -558,3 +558,4 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
 .about-link__copy { flex: 1 1 22rem; }
 .about-link__copy h2 { margin-bottom: .35em; }
 .about-link__copy p { margin: 0; }
+.office__tag { display: inline-block; font-size: .8rem; color: #9fd3e3; margin: .1rem 0 .15rem; }

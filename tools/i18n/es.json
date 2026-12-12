@@ -131,8 +131,8 @@
     "f_phone": ">Número de WhatsApp <span",
     "f_phone_hint": ">Con el prefijo del país (por ejemplo +34), si también quieres hablar por WhatsApp.</p>",
     "of_title": ">Oficinas de DXN en Europa</h2>",
-    "of_lead": ">DXN tiene su propia oficina y tienda en cada país. Aquí están las direcciones en los países de esta página.</p>",
-    "of_note": ">Las direcciones pueden cambiar. Antes de ir, consulta el horario con la oficina o pregúntame.</p>",
+    "of_lead": ">Las oficinas oficiales de DXN que atienden a los países de esta página.</p>",
+    "of_note": ">Del sitio oficial de DXN Europe. Las direcciones pueden cambiar: consulta el horario antes de ir o pregúntame. <a",
     "of_map": ">Abrir en Google Maps</a>",
     "of_back": "href=\"#join\">Pregúntame lo que quieras</a>",
     "of_c_gr": "office__country\">Grecia</h3>",
@@ -142,7 +142,10 @@
     "of_c_pl": "office__country\">Polonia</h3>",
     "of_c_hu": "office__country\">Hungría</h3>",
     "of_c_ro": "office__country\">Rumanía</h3>",
-    "of_c_cz": "office__country\">República Checa</h3>"
+    "of_c_cz": "office__country\">República Checa</h3>",
+    "of_sc": "office__tag\">Centro de servicio</span>",
+    "of_online": "office__tag\">Atiende a Alemania: pedidos y consultas en línea</span>",
+    "of_c_cy": "office__country\">Chipre</h3>"
   },
   "js": {
     "regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.",

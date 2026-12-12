@@ -131,8 +131,8 @@
     "f_phone": ">WhatsApp-szám <span",
     "f_phone_hint": ">Országhívószámmal (például +36), ha WhatsAppon is beszélgetnél.</p>",
     "of_title": ">DXN-irodák Európában</h2>",
-    "of_lead": ">A DXN-nek minden országban saját irodája és üzlete van. Itt vannak a címek az oldal országaiban.</p>",
-    "of_note": ">A címek változhatnak. Látogatás előtt ellenőrizd a nyitvatartást az irodánál, vagy kérdezz meg engem.</p>",
+    "of_lead": ">A hivatalos DXN-irodák, amelyek az oldal országait kiszolgálják.</p>",
+    "of_note": ">A DXN Europe hivatalos oldaláról. A címek változhatnak, ezért látogatás előtt ellenőrizd a nyitvatartást, vagy kérdezz meg engem. <a",
     "of_map": ">Megnyitás a Google Térképen</a>",
     "of_back": "href=\"#join\">Kérdezz bármit</a>",
     "of_c_gr": "office__country\">Görögország</h3>",
@@ -142,7 +142,10 @@
     "of_c_pl": "office__country\">Lengyelország</h3>",
     "of_c_hu": "office__country\">Magyarország</h3>",
     "of_c_ro": "office__country\">Románia</h3>",
-    "of_c_cz": "office__country\">Csehország</h3>"
+    "of_c_cz": "office__country\">Csehország</h3>",
+    "of_sc": "office__tag\">Szervizközpont</span>",
+    "of_online": "office__tag\">Németországot szolgálja ki: online rendelések és kérdések</span>",
+    "of_c_cy": "office__country\">Ciprus</h3>"
   },
   "js": {
     "regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.",
