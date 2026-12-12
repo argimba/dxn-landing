@@ -127,7 +127,9 @@
     "fb_p": ">Neue Produkte, Fotos und kurze Videos. Folge der Seite, um sie in deinem Feed zu sehen.</p>",
     "fb_visit": "<span>Seite ansehen</span>",
     "fb_follow": "<span>Folgen</span>",
-    "fb_hint": ">Öffnet sich in einem neuen Tab. Tippe dort auf „Folgen“.</p>"
+    "fb_hint": ">Öffnet sich in einem neuen Tab. Tippe dort auf „Folgen“.</p>",
+    "f_phone": ">WhatsApp-Nummer <span",
+    "f_phone_hint": ">Mit Ländervorwahl (zum Beispiel +49), wenn du auch über WhatsApp schreiben möchtest.</p>"
   },
   "js": {
     "regHint": "Öffnet DXN eWorld, die offizielle Anmeldeseite von DXN, in deiner Sprache. Wenn das Feld für den Sponsor-Code leer ist, gib meinen ein: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Akzeptieren",
     "cookieReject": "Ablehnen",
     "cookieMore": "Datenschutzerklärung",
-    "cookieSettings": "Cookie-Einstellungen"
+    "cookieSettings": "Cookie-Einstellungen",
+    "errPhone": "Bitte gib die Nummer nur mit Ziffern ein, beginnend mit der Ländervorwahl (zum Beispiel +49)."
   }
 }

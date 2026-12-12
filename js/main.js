@@ -34,6 +34,7 @@ const T = Object.assign({
   soundOff: 'Sound off',
   errName: 'Please enter your full name.',
   errEmail: 'Please enter a valid email address.',
+  errPhone: 'Please enter the number with digits only, starting with your country code (for example +30).',
   errConsent: 'Please tick the box so I can contact you.',
   notConnected: 'The form is not connected yet. Please try again later.',
   sending: 'Sending…',
@@ -162,6 +163,16 @@ const T = Object.assign({
       const sel = document.getElementById('reg-country');
       track('Lead', { content_name: 'DXN registration', country: sel ? sel.value : '' });
     });
+
+    // Coffee page: each question button the visitor taps = custom event "CoffeeStep",
+    // so Events Manager shows at which question visitors stop.
+    document.querySelectorAll('[data-step]').forEach((a) => {
+      a.addEventListener('click', () => {
+        if (window.fbq && getConsent() === 'granted') {
+          window.fbq('trackCustom', 'CoffeeStep', { step: a.dataset.step, lang: document.documentElement.lang });
+        }
+      });
+    });
   }
 
   /* ---------- Language menu: close on outside click or Escape ---------- */
@@ -219,7 +230,7 @@ const T = Object.assign({
     const pageEworldLang = pageLang === 'es' ? 'es-ES' : (pageLang !== 'en' && EWORLD_LANGS.includes(pageLang) ? pageLang : '');
     const linkFor = (c) => {
       const lang = pageEworldLang || COUNTRY_LANG[c] || browserEworldLang();
-      return `${EWORLD_REGISTER}?ref=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
+      return `${EWORLD_REGISTER}?sponsor_code=${SPONSOR_CODE}&lang=${encodeURIComponent(lang)}`;
     };
 
     // Hero line "For friends in Cyprus, Germany, ..." lists the EU countries. A visitor from a newer
@@ -253,6 +264,24 @@ const T = Object.assign({
     document.getElementById('register-form').addEventListener('submit', (e) => e.preventDefault());
     update();
   }
+
+  /* ---------- YouTube videos: nothing loads from YouTube until the visitor taps one ----------
+     Then the player comes from youtube-nocookie.com (YouTube's privacy-enhanced mode). */
+  document.querySelectorAll('.yt__btn[data-yt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.yt;
+      if (!/^[\w-]{11}$/.test(id)) return;
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      frame.title = btn.getAttribute('aria-label') || 'YouTube video';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.loading = 'lazy';
+      btn.replaceWith(frame);
+      frame.focus();
+      track('ViewContent', { content_name: 'YouTube ' + id });
+    });
+  });
 
   /* ---------- Videos (hero + company): muted, play only while visible ---------- */
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -337,13 +366,19 @@ const T = Object.assign({
     setError(F.email, emailOk ? '' : T.errEmail);
     if (!emailOk) firstBad = firstBad || F.email;
 
+    // WhatsApp number: optional; if given, digits with an optional + and spaces, dashes or brackets.
+    const phone = F.phone ? F.phone.value.trim() : '';
+    const phoneOk = !phone || (/^\+?[0-9][0-9 ()\-.]{5,23}$/.test(phone) && phone.replace(/\D/g, '').length >= 7);
+    if (F.phone) setError(F.phone, phoneOk ? '' : T.errPhone);
+    if (!phoneOk) firstBad = firstBad || F.phone;
+
     setError(F.consent, F.consent.checked ? '' : T.errConsent);
     if (!F.consent.checked) firstBad = firstBad || F.consent;
 
     return firstBad;
   };
 
-  ['name', 'email'].forEach((n) =>
+  ['name', 'email', 'phone'].filter((n) => F[n]).forEach((n) =>
     F[n].addEventListener('blur', () => { if (F[n].value) validate(); }));
   F.consent.addEventListener('change', () => setError(F.consent, ''));
 

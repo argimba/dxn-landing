@@ -127,7 +127,9 @@
     "fb_p": ">Új termékek, fotók és rövid videók. Kövesd az oldalt, hogy megjelenjenek a hírfolyamodban.</p>",
     "fb_visit": "<span>Oldal megtekintése</span>",
     "fb_follow": "<span>Követés</span>",
-    "fb_hint": ">Új lapon nyílik meg. A Facebookon koppints a „Követés” gombra.</p>"
+    "fb_hint": ">Új lapon nyílik meg. A Facebookon koppints a „Követés” gombra.</p>",
+    "f_phone": ">WhatsApp-szám <span",
+    "f_phone_hint": ">Országhívószámmal (például +36), ha WhatsAppon is beszélgetnél.</p>"
   },
   "js": {
     "regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Elfogadom",
     "cookieReject": "Elutasítom",
     "cookieMore": "Adatvédelmi szabályzat",
-    "cookieSettings": "Süti-beállítások"
+    "cookieSettings": "Süti-beállítások",
+    "errPhone": "A számot csak számjegyekkel írd be, az országhívószámmal kezdve (például +36)."
   }
 }

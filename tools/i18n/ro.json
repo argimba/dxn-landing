@@ -127,7 +127,9 @@
     "fb_p": ">Produse noi, fotografii și videoclipuri scurte. Urmărește pagina ca să le vezi în feed.</p>",
     "fb_visit": "<span>Vezi pagina</span>",
     "fb_follow": "<span>Urmărește</span>",
-    "fb_hint": ">Se deschide într-o filă nouă. Pe Facebook, apasă „Urmărește”.</p>"
+    "fb_hint": ">Se deschide într-o filă nouă. Pe Facebook, apasă „Urmărește”.</p>",
+    "f_phone": ">Număr de WhatsApp <span",
+    "f_phone_hint": ">Cu prefixul țării (de exemplu +40), dacă vrei să vorbim și pe WhatsApp.</p>"
   },
   "js": {
     "regHint": "Deschide DXN eWorld, site-ul oficial de înscriere DXN, în limba ta. Dacă codul de sponsor este gol, scrie-l pe al meu: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Accept",
     "cookieReject": "Refuz",
     "cookieMore": "Politica de confidențialitate",
-    "cookieSettings": "Setări cookie"
+    "cookieSettings": "Setări cookie",
+    "errPhone": "Scrie numărul doar cu cifre, începând cu prefixul țării (de exemplu +40)."
   }
 }

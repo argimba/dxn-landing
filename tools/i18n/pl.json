@@ -127,7 +127,9 @@
     "fb_p": ">Nowe produkty, zdjęcia i krótkie filmy. Obserwuj stronę, aby widzieć je w swoim kanale.</p>",
     "fb_visit": "<span>Zobacz stronę</span>",
     "fb_follow": "<span>Obserwuj</span>",
-    "fb_hint": ">Otwiera się w nowej karcie. Na Facebooku kliknij „Obserwuj”.</p>"
+    "fb_hint": ">Otwiera się w nowej karcie. Na Facebooku kliknij „Obserwuj”.</p>",
+    "f_phone": ">Numer WhatsApp <span",
+    "f_phone_hint": ">Z numerem kierunkowym kraju (na przykład +48), jeśli chcesz porozmawiać też na WhatsAppie.</p>"
   },
   "js": {
     "regHint": "Otwiera DXN eWorld, oficjalną stronę rejestracji DXN, w Twoim języku. Jeśli pole kodu sponsora jest puste, wpisz mój: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Akceptuję",
     "cookieReject": "Odrzucam",
     "cookieMore": "Polityka prywatności",
-    "cookieSettings": "Ustawienia cookie"
+    "cookieSettings": "Ustawienia cookie",
+    "errPhone": "Wpisz numer tylko cyframi, zaczynając od numeru kierunkowego kraju (na przykład +48)."
   }
 }

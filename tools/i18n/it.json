@@ -127,7 +127,9 @@
     "fb_p": ">Nuovi prodotti, foto e brevi video. Segui la pagina per vederli nel tuo feed.</p>",
     "fb_visit": "<span>Vedi la pagina</span>",
     "fb_follow": "<span>Segui</span>",
-    "fb_hint": ">Si apre in una nuova scheda. Su Facebook, tocca «Segui».</p>"
+    "fb_hint": ">Si apre in una nuova scheda. Su Facebook, tocca «Segui».</p>",
+    "f_phone": ">Numero WhatsApp <span",
+    "f_phone_hint": ">Con il prefisso internazionale (per esempio +39), se vuoi sentirci anche su WhatsApp.</p>"
   },
   "js": {
     "regHint": "Apre DXN eWorld, il sito ufficiale di iscrizione DXN, nella tua lingua. Se il codice sponsor è vuoto, inserisci il mio: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Accetta",
     "cookieReject": "Rifiuta",
     "cookieMore": "Informativa sulla privacy",
-    "cookieSettings": "Impostazioni cookie"
+    "cookieSettings": "Impostazioni cookie",
+    "errPhone": "Scrivi il numero solo con cifre, iniziando dal prefisso internazionale (per esempio +39)."
   }
 }
