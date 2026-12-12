@@ -34,6 +34,7 @@ const T = Object.assign({
   soundOff: 'Sound off',
   errName: 'Please enter your full name.',
   errEmail: 'Please enter a valid email address.',
+  errPhone: 'Please enter the number with digits only, starting with your country code (for example +30).',
   errConsent: 'Please tick the box so I can contact you.',
   notConnected: 'The form is not connected yet. Please try again later.',
   sending: 'Sending…',
@@ -365,13 +366,19 @@ const T = Object.assign({
     setError(F.email, emailOk ? '' : T.errEmail);
     if (!emailOk) firstBad = firstBad || F.email;
 
+    // WhatsApp number: optional; if given, digits with an optional + and spaces, dashes or brackets.
+    const phone = F.phone ? F.phone.value.trim() : '';
+    const phoneOk = !phone || (/^\+?[0-9][0-9 ()\-.]{5,23}$/.test(phone) && phone.replace(/\D/g, '').length >= 7);
+    if (F.phone) setError(F.phone, phoneOk ? '' : T.errPhone);
+    if (!phoneOk) firstBad = firstBad || F.phone;
+
     setError(F.consent, F.consent.checked ? '' : T.errConsent);
     if (!F.consent.checked) firstBad = firstBad || F.consent;
 
     return firstBad;
   };
 
-  ['name', 'email'].forEach((n) =>
+  ['name', 'email', 'phone'].filter((n) => F[n]).forEach((n) =>
     F[n].addEventListener('blur', () => { if (F[n].value) validate(); }));
   F.consent.addEventListener('change', () => setError(F.consent, ''));
 

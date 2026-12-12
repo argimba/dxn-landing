@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../css/style.css?v=20261212b">
+  <link rel="stylesheet" href="../../css/style.css?v=20261212d">
 </head>
 <body>
   <a class="skip" href="#join">Mergi la formular</a>
@@ -336,6 +336,12 @@
             <p class="field__error" id="email-error"></p>
           </div>
           <div class="field">
+            <label for="phone">Număr de WhatsApp <span class="opt">(opțional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25">
+            <p class="field__hint">Cu prefixul țării (de exemplu +40), dacă vrei să vorbim și pe WhatsApp.</p>
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
             <label for="country">Țara <span class="opt">(opțional)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Alege-ți țara</option>
@@ -405,7 +411,7 @@
     </div>
   </footer>
 
-  <script>window.I18N = {"regHint": "Deschide DXN eWorld, site-ul oficial de înscriere DXN, în limba ta. Dacă codul de sponsor este gol, scrie-l pe al meu: {code}.", "pause": "Pauză", "play": "Redă", "soundOn": "Pornește sunetul", "soundOff": "Oprește sunetul", "errName": "Scrie-ți numele complet.", "errEmail": "Scrie o adresă de email validă.", "errConsent": "Bifează căsuța ca să te pot contacta.", "notConnected": "Formularul nu este încă conectat. Încearcă din nou mai târziu.", "sending": "Se trimite…", "send": "Trimite datele mele", "okPrivacy": "Mulțumesc. Am primit cererea ta și îți voi răspunde pe email.", "ok": "Mulțumesc! Am primit datele tale și îți voi scrie personal în curând.", "fail": "Ne pare rău, ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou.", "cookieText": "Cu acordul tău, această pagină folosește Meta Pixel (cookie-uri de la Facebook) pentru a măsura ce reclame aduc vizitatori aici. Fără el, pagina funcționează la fel.", "cookieAccept": "Accept", "cookieReject": "Refuz", "cookieMore": "Politica de confidențialitate", "cookieSettings": "Setări cookie"};</script>
-  <script src="../../js/main.js?v=20261211b" defer></script>
+  <script>window.I18N = {"regHint": "Deschide DXN eWorld, site-ul oficial de înscriere DXN, în limba ta. Dacă codul de sponsor este gol, scrie-l pe al meu: {code}.", "pause": "Pauză", "play": "Redă", "soundOn": "Pornește sunetul", "soundOff": "Oprește sunetul", "errName": "Scrie-ți numele complet.", "errEmail": "Scrie o adresă de email validă.", "errConsent": "Bifează căsuța ca să te pot contacta.", "notConnected": "Formularul nu este încă conectat. Încearcă din nou mai târziu.", "sending": "Se trimite…", "send": "Trimite datele mele", "okPrivacy": "Mulțumesc. Am primit cererea ta și îți voi răspunde pe email.", "ok": "Mulțumesc! Am primit datele tale și îți voi scrie personal în curând.", "fail": "Ne pare rău, ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou.", "cookieText": "Cu acordul tău, această pagină folosește Meta Pixel (cookie-uri de la Facebook) pentru a măsura ce reclame aduc vizitatori aici. Fără el, pagina funcționează la fel.", "cookieAccept": "Accept", "cookieReject": "Refuz", "cookieMore": "Politica de confidențialitate", "cookieSettings": "Setări cookie", "errPhone": "Scrie numărul doar cu cifre, începând cu prefixul țării (de exemplu +40)."};</script>
+  <script src="../../js/main.js?v=20261212a" defer></script>
 </body>
 </html>

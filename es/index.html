@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/img/home/hero-cup.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261212b">
+  <link rel="stylesheet" href="../css/style.css?v=20261212d">
 </head>
 <body class="page-home">
   <a class="skip" href="#join">Ir al formulario</a>
@@ -345,6 +345,12 @@
             <p class="field__error" id="email-error"></p>
           </div>
           <div class="field">
+            <label for="phone">Número de WhatsApp <span class="opt">(opcional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25">
+            <p class="field__hint">Con el prefijo del país (por ejemplo +34), si también quieres hablar por WhatsApp.</p>
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
             <label for="country">País <span class="opt">(opcional)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Elige tu país</option>
@@ -413,7 +419,7 @@
     </div>
   </footer>
 
-  <script>window.I18N = {"regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.", "pause": "Pausa", "play": "Reproducir", "soundOn": "Activar sonido", "soundOff": "Quitar sonido", "errName": "Escribe tu nombre completo.", "errEmail": "Escribe un email válido.", "errConsent": "Marca la casilla para que pueda contactarte.", "notConnected": "El formulario aún no está conectado. Inténtalo de nuevo más tarde.", "sending": "Enviando…", "send": "Enviar mis datos", "okPrivacy": "Gracias. He recibido tu solicitud y te responderé por email.", "ok": "¡Gracias! He recibido tus datos y pronto te escribiré personalmente.", "fail": "Lo siento, algo salió mal. Comprueba tu conexión e inténtalo de nuevo.", "cookieText": "Con tu permiso, esta página usa el Meta Pixel (cookies de Facebook) para medir qué anuncios traen visitantes aquí. Sin él, la página funciona igual.", "cookieAccept": "Aceptar", "cookieReject": "Rechazar", "cookieMore": "Política de privacidad", "cookieSettings": "Configuración de cookies", "countryLine": "Para amigos en {country}."};</script>
-  <script src="../js/main.js?v=20261211b" defer></script>
+  <script>window.I18N = {"regHint": "Abre DXN eWorld, la web oficial de registro de DXN, en tu idioma. Si el código de patrocinador está vacío, escribe el mío: {code}.", "pause": "Pausa", "play": "Reproducir", "soundOn": "Activar sonido", "soundOff": "Quitar sonido", "errName": "Escribe tu nombre completo.", "errEmail": "Escribe un email válido.", "errConsent": "Marca la casilla para que pueda contactarte.", "notConnected": "El formulario aún no está conectado. Inténtalo de nuevo más tarde.", "sending": "Enviando…", "send": "Enviar mis datos", "okPrivacy": "Gracias. He recibido tu solicitud y te responderé por email.", "ok": "¡Gracias! He recibido tus datos y pronto te escribiré personalmente.", "fail": "Lo siento, algo salió mal. Comprueba tu conexión e inténtalo de nuevo.", "cookieText": "Con tu permiso, esta página usa el Meta Pixel (cookies de Facebook) para medir qué anuncios traen visitantes aquí. Sin él, la página funciona igual.", "cookieAccept": "Aceptar", "cookieReject": "Rechazar", "cookieMore": "Política de privacidad", "cookieSettings": "Configuración de cookies", "countryLine": "Para amigos en {country}.", "errPhone": "Escribe el número solo con cifras, empezando por el prefijo del país (por ejemplo +34)."};</script>
+  <script src="../js/main.js?v=20261212a" defer></script>
 </body>
 </html>

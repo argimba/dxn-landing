@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../../assets/video/dxn-presenter-poster.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../css/style.css?v=20261212b">
+  <link rel="stylesheet" href="../../css/style.css?v=20261212d">
 </head>
 <body>
   <a class="skip" href="#join">Ugrás az űrlaphoz</a>
@@ -336,6 +336,12 @@
             <p class="field__error" id="email-error"></p>
           </div>
           <div class="field">
+            <label for="phone">WhatsApp-szám <span class="opt">(nem kötelező)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25">
+            <p class="field__hint">Országhívószámmal (például +36), ha WhatsAppon is beszélgetnél.</p>
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
             <label for="country">Ország <span class="opt">(nem kötelező)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Válaszd ki az országod</option>
@@ -405,7 +411,7 @@
     </div>
   </footer>
 
-  <script>window.I18N = {"regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.", "pause": "Szünet", "play": "Lejátszás", "soundOn": "Hang be", "soundOff": "Hang ki", "errName": "Add meg a teljes neved.", "errEmail": "Adj meg egy érvényes e-mail-címet.", "errConsent": "Jelöld be a négyzetet, hogy felvehessem veled a kapcsolatot.", "notConnected": "Az űrlap még nincs bekötve. Kérlek, próbáld újra később.", "sending": "Küldés…", "send": "Adataim elküldése", "okPrivacy": "Köszönöm. Megkaptam a kérésedet, és e-mailben válaszolok.", "ok": "Köszönöm! Megkaptam az adataidat, és hamarosan személyesen írok neked.", "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra.", "cookieText": "A hozzájárulásoddal ez az oldal a Meta Pixelt (a Facebook sütijeit) használja annak mérésére, hogy mely hirdetések hoznak ide látogatókat. Nélküle az oldal ugyanúgy működik.", "cookieAccept": "Elfogadom", "cookieReject": "Elutasítom", "cookieMore": "Adatvédelmi szabályzat", "cookieSettings": "Süti-beállítások"};</script>
-  <script src="../../js/main.js?v=20261211b" defer></script>
+  <script>window.I18N = {"regHint": "Megnyitja a DXN eWorldöt, a DXN hivatalos regisztrációs oldalát, a te nyelveden. Ha a szponzorkód mező üres, írd be az enyémet: {code}.", "pause": "Szünet", "play": "Lejátszás", "soundOn": "Hang be", "soundOff": "Hang ki", "errName": "Add meg a teljes neved.", "errEmail": "Adj meg egy érvényes e-mail-címet.", "errConsent": "Jelöld be a négyzetet, hogy felvehessem veled a kapcsolatot.", "notConnected": "Az űrlap még nincs bekötve. Kérlek, próbáld újra később.", "sending": "Küldés…", "send": "Adataim elküldése", "okPrivacy": "Köszönöm. Megkaptam a kérésedet, és e-mailben válaszolok.", "ok": "Köszönöm! Megkaptam az adataidat, és hamarosan személyesen írok neked.", "fail": "Sajnos valami hiba történt. Ellenőrizd a kapcsolatot, és próbáld újra.", "cookieText": "A hozzájárulásoddal ez az oldal a Meta Pixelt (a Facebook sütijeit) használja annak mérésére, hogy mely hirdetések hoznak ide látogatókat. Nélküle az oldal ugyanúgy működik.", "cookieAccept": "Elfogadom", "cookieReject": "Elutasítom", "cookieMore": "Adatvédelmi szabályzat", "cookieSettings": "Süti-beállítások", "errPhone": "A számot csak számjegyekkel írd be, az országhívószámmal kezdve (például +36)."};</script>
+  <script src="../../js/main.js?v=20261212a" defer></script>
 </body>
 </html>

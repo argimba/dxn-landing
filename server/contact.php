@@ -67,6 +67,11 @@ $name = clean($p['name'] ?? '', 100);
 $email = mb_strtolower(clean($p['email'] ?? '', 150));
 $country = clean($p['country'] ?? '', 60);
 $message = clean($p['message'] ?? '', 2000);
+// WhatsApp number (optional): keep it only if it looks like a phone number.
+$phone = clean($p['phone'] ?? '', 25);
+if ($phone !== '' && (!preg_match('/^\+?[0-9][0-9 ().\-]{5,23}$/', $phone) || strlen(preg_replace('/\D/', '', $phone)) < 7)) {
+    $phone = '';
+}
 $page = clean($p['page'] ?? '', 200);
 $topic = array_key_exists($p['topic'] ?? '', TOPICS) ? $p['topic'] : 'membership';
 
@@ -95,9 +100,10 @@ if ($fh === false) {
 }
 flock($fh, LOCK_EX);
 if ($isNew) {
-    fputcsv($fh, ['Received', 'Topic', 'Name', 'Email', 'Country', 'Message', 'Consent', 'Consent text version', 'Page']);
+    fputcsv($fh, ['Received', 'Topic', 'Name', 'Email', 'Country', 'Message', 'Consent', 'Consent text version', 'Page', 'WhatsApp']);
 }
-fputcsv($fh, array_map('csv_safe', [date('c'), $topic, $name, $email, $country, $message, 'yes', CONSENT_VERSION, $page]));
+// WhatsApp is the last column, so rows saved before it was added keep their columns.
+fputcsv($fh, array_map('csv_safe', [date('c'), $topic, $name, $email, $country, $message, 'yes', CONSENT_VERSION, $page, $phone]));
 flock($fh, LOCK_UN);
 fclose($fh);
 
@@ -108,8 +114,10 @@ $row = static fn(string $k, string $v): string =>
     '<tr><td style="color:#666;vertical-align:top">' . $k . '</td><td>' . nl2br(esc($v !== '' ? $v : '–')) . '</td></tr>';
 $html = '<p><b>' . esc($label) . '</b> from reishiclub.eu.</p>'
     . '<table cellpadding="6" style="border-collapse:collapse;font-family:sans-serif">'
-    . $row('Name', $name) . $row('Email', $email) . $row('Country', $country) . $row('Message', $message)
-    . '</table><p style="color:#666">Hit Reply to answer them directly.</p>';
+    . $row('Name', $name) . $row('Email', $email) . $row('WhatsApp', $phone) . $row('Country', $country) . $row('Message', $message)
+    . '</table>'
+    . ($phone !== '' ? '<p><a href="https://wa.me/' . preg_replace('/\D/', '', $phone) . '">Open a WhatsApp chat with ' . esc($name) . '</a></p>' : '')
+    . '<p style="color:#666">Hit Reply to answer them directly.</p>';
 
 $headers = implode("\r\n", [
     'MIME-Version: 1.0',

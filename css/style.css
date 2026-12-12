@@ -243,7 +243,7 @@ p { margin: 0 0 1em; }
 .field label { display: block; font-weight: 700; color: var(--navy); margin-bottom: .4rem; font-size: .96rem; }
 .req { color: var(--primary); }
 .opt { font-weight: 400; color: var(--muted); }
-input[type="text"], input[type="email"], select, textarea {
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
   width: 100%; font: inherit; color: var(--navy);
   padding: .8rem .95rem; border: 1.5px solid var(--line); border-radius: 10px;
   background: #fff; transition: border-color .2s;
@@ -537,3 +537,4 @@ input:focus, select:focus, textarea:focus { border-color: var(--primary); outlin
   .p-hero__grid { min-height: 0; }
   .p-hero__copy { grid-column: auto; padding-top: .5rem; }
 }
+.field__hint { font-size: .85rem; color: var(--muted); margin: .35rem 0 0; }

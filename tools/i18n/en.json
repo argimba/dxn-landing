@@ -124,6 +124,8 @@
     "fb_p": ">New products, photos and short videos. Follow the page to see them in your feed.</p>",
     "fb_visit": "<span>Visit the page</span>",
     "fb_follow": "<span>Follow</span>",
-    "fb_hint": ">Opens in a new tab. On Facebook, tap “Follow”.</p>"
+    "fb_hint": ">Opens in a new tab. On Facebook, tap “Follow”.</p>",
+    "f_phone": ">WhatsApp number <span",
+    "f_phone_hint": ">With country code (for example +30 or +49), if you'd also like to chat on WhatsApp.</p>"
   }
 }

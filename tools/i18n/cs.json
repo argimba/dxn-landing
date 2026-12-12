@@ -127,7 +127,9 @@
     "fb_p": ">Nové produkty, fotky a krátká videa. Sledujte stránku, ať je uvidíte ve svém kanálu.</p>",
     "fb_visit": "<span>Zobrazit stránku</span>",
     "fb_follow": "<span>Sledovat</span>",
-    "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>"
+    "fb_hint": ">Otevře se na nové kartě. Na Facebooku klepněte na „Sledovat“.</p>",
+    "f_phone": ">Číslo na WhatsApp <span",
+    "f_phone_hint": ">S předvolbou země (například +420), pokud si chcete psát i přes WhatsApp.</p>"
   },
   "js": {
     "regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.",
@@ -148,6 +150,7 @@
     "cookieAccept": "Přijmout",
     "cookieReject": "Odmítnout",
     "cookieMore": "Zásady ochrany osobních údajů",
-    "cookieSettings": "Nastavení cookies"
+    "cookieSettings": "Nastavení cookies",
+    "errPhone": "Zadejte číslo pouze číslicemi, začínající předvolbou země (například +420)."
   }
 }

@@ -33,7 +33,7 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="../assets/img/home/hero-cup.webp" fetchpriority="high">
-  <link rel="stylesheet" href="../css/style.css?v=20261212b">
+  <link rel="stylesheet" href="../css/style.css?v=20261212d">
 </head>
 <body class="page-home">
   <a class="skip" href="#join">Μετάβαση στη φόρμα</a>
@@ -345,6 +345,12 @@
             <p class="field__error" id="email-error"></p>
           </div>
           <div class="field">
+            <label for="phone">Αριθμός WhatsApp <span class="opt">(προαιρετικό)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25">
+            <p class="field__hint">Με τον κωδικό χώρας (π.χ. +30 ή +357), αν θέλεις να τα πούμε και στο WhatsApp.</p>
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
             <label for="country">Χώρα <span class="opt">(προαιρετικό)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Διάλεξε τη χώρα σου</option>
@@ -413,7 +419,7 @@
     </div>
   </footer>
 
-  <script>window.I18N = {"regHint": "Ανοίγει το DXN eWorld, το επίσημο site εγγραφής της DXN, στη γλώσσα σου. Αν ο κωδικός χορηγού είναι κενός, γράψε τον δικό μου: {code}.", "pause": "Παύση", "play": "Αναπαραγωγή", "soundOn": "Με ήχο", "soundOff": "Χωρίς ήχο", "errName": "Γράψε το ονοματεπώνυμό σου.", "errEmail": "Γράψε ένα σωστό email.", "errConsent": "Τσέκαρε το κουτάκι για να μπορώ να επικοινωνήσω μαζί σου.", "notConnected": "Η φόρμα δεν έχει συνδεθεί ακόμα. Δοκίμασε ξανά αργότερα.", "sending": "Αποστολή…", "send": "Αποστολή στοιχείων", "okPrivacy": "Ευχαριστώ. Έλαβα το αίτημά σου και θα σου απαντήσω με email.", "ok": "Ευχαριστώ! Έλαβα τα στοιχεία σου και θα σου στείλω σύντομα προσωπικά email.", "fail": "Κάτι πήγε στραβά. Έλεγξε τη σύνδεσή σου και δοκίμασε ξανά.", "cookieText": "Με τη συγκατάθεσή σου, αυτή η σελίδα χρησιμοποιεί το Meta Pixel (cookies του Facebook) για να μετρά ποιες διαφημίσεις φέρνουν επισκέπτες εδώ. Χωρίς αυτό, η σελίδα λειτουργεί ακριβώς το ίδιο.", "cookieAccept": "Αποδοχή", "cookieReject": "Απόρριψη", "cookieMore": "Πολιτική απορρήτου", "cookieSettings": "Ρυθμίσεις cookies"};</script>
-  <script src="../js/main.js?v=20261211b" defer></script>
+  <script>window.I18N = {"regHint": "Ανοίγει το DXN eWorld, το επίσημο site εγγραφής της DXN, στη γλώσσα σου. Αν ο κωδικός χορηγού είναι κενός, γράψε τον δικό μου: {code}.", "pause": "Παύση", "play": "Αναπαραγωγή", "soundOn": "Με ήχο", "soundOff": "Χωρίς ήχο", "errName": "Γράψε το ονοματεπώνυμό σου.", "errEmail": "Γράψε ένα σωστό email.", "errConsent": "Τσέκαρε το κουτάκι για να μπορώ να επικοινωνήσω μαζί σου.", "notConnected": "Η φόρμα δεν έχει συνδεθεί ακόμα. Δοκίμασε ξανά αργότερα.", "sending": "Αποστολή…", "send": "Αποστολή στοιχείων", "okPrivacy": "Ευχαριστώ. Έλαβα το αίτημά σου και θα σου απαντήσω με email.", "ok": "Ευχαριστώ! Έλαβα τα στοιχεία σου και θα σου στείλω σύντομα προσωπικά email.", "fail": "Κάτι πήγε στραβά. Έλεγξε τη σύνδεσή σου και δοκίμασε ξανά.", "cookieText": "Με τη συγκατάθεσή σου, αυτή η σελίδα χρησιμοποιεί το Meta Pixel (cookies του Facebook) για να μετρά ποιες διαφημίσεις φέρνουν επισκέπτες εδώ. Χωρίς αυτό, η σελίδα λειτουργεί ακριβώς το ίδιο.", "cookieAccept": "Αποδοχή", "cookieReject": "Απόρριψη", "cookieMore": "Πολιτική απορρήτου", "cookieSettings": "Ρυθμίσεις cookies", "errPhone": "Γράψε τον αριθμό μόνο με ψηφία, ξεκινώντας με τον κωδικό χώρας (π.χ. +30)."};</script>
+  <script src="../js/main.js?v=20261212a" defer></script>
 </body>
 </html>

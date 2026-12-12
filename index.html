@@ -33,7 +33,7 @@
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/img/home/hero-cup.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261212b">
+  <link rel="stylesheet" href="css/style.css?v=20261212d">
 </head>
 <body class="page-home">
   <a class="skip" href="#join">Skip to the form</a>
@@ -345,6 +345,12 @@
             <p class="field__error" id="email-error"></p>
           </div>
           <div class="field">
+            <label for="phone">WhatsApp number <span class="opt">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="25">
+            <p class="field__hint">With country code (for example +30 or +49), if you'd also like to chat on WhatsApp.</p>
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
             <label for="country">Country <span class="opt">(optional)</span></label>
             <select id="country" name="country" autocomplete="country-name">
               <option value="">Select your country</option>
@@ -413,6 +419,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261211b" defer></script>
+  <script src="js/main.js?v=20261212a" defer></script>
 </body>
 </html>
