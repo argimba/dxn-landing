@@ -145,7 +145,9 @@
     "of_c_cz": "office__country\">Repubblica Ceca</h3>",
     "of_sc": "office__tag\">Centro servizi</span>",
     "of_online": "office__tag\">Serve la Germania: ordini e richieste online</span>",
-    "of_c_cy": "office__country\">Cipro</h3>"
+    "of_c_cy": "office__country\">Cipro</h3>",
+    "of_ath": "<br>Leof. Syngrou 16<br>117 42 Athens<br>",
+    "of_thes": "<br>Mitropoleos 97<br>546 22 Thessaloniki<br>"
   },
   "js": {
     "regHint": "Apre DXN eWorld, il sito ufficiale di iscrizione DXN, nella tua lingua. Se il codice sponsor è vuoto, inserisci il mio: {code}.",

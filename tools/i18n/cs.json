@@ -145,7 +145,9 @@
     "of_c_cz": "office__country\">Česko</h3>",
     "of_sc": "office__tag\">Servisní centrum</span>",
     "of_online": "office__tag\">Obsluhuje Německo: online objednávky a dotazy</span>",
-    "of_c_cy": "office__country\">Kypr</h3>"
+    "of_c_cy": "office__country\">Kypr</h3>",
+    "of_ath": "<br>Leof. Syngrou 16<br>117 42 Athens<br>",
+    "of_thes": "<br>Mitropoleos 97<br>546 22 Thessaloniki<br>"
   },
   "js": {
     "regHint": "Otevře DXN eWorld, oficiální registrační web DXN, ve vašem jazyce. Pokud je pole pro kód sponzora prázdné, zadejte můj: {code}.",
