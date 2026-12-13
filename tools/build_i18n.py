@@ -2,13 +2,14 @@
 """Build the translated pages (el/, de/, es/, ...) from the English pages.
 
 The English pages are the only ones you edit by hand:
-- index.html           the home page        -> el/index.html, de/index.html, ...
-                       its own texts in tools/i18n/home/<lang>.json
-- products/index.html  the product catalog  -> el/products/index.html, ...
+- index.html           the home page: the product catalog -> el/index.html, de/index.html, ...
                        texts in tools/i18n/<lang>.json
+- coffee/index.html    the coffee conversation             -> el/coffee/index.html, ...
+                       its own texts in tools/i18n/home/<lang>.json
+- products/            old address of the catalog: a redirect to the home page, in every language
 
 tools/i18n/<lang>.json also holds what both pages share (form, registration box, footer,
-interface texts for main.js, country and locale): the home page uses those translations too.
+interface texts for main.js, country and locale): the coffee page uses those translations too.
 
 Each <lang>.json holds the same keys as en.json next to it, translated. Run from the repo root:
 
@@ -29,8 +30,26 @@ BASE = 'https://reishiclub.eu/'
 LANGS = ['el', 'de', 'es', 'it', 'pl', 'hu', 'ro', 'cs']
 
 
+CATALOG = ''          # the catalog is the home page
+COFFEE = 'coffee/'    # the coffee conversation
+
 SHOP_EN = 'https://wellness.dxnshop.gr/dxnshop/webphp/en/'
 SHOP_LANGS = set()  # every page opens the English e-shop, as asked
+
+
+REDIRECT = """<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Reishi Club</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+<script>location.replace('../' + location.search + location.hash);</script>
+</head>
+<body><p><a href="{url}">Reishi Club</a></p></body>
+</html>
+"""
 
 
 def in_folder(v, page):
@@ -46,10 +65,10 @@ def pieces(page, src, lang):
     """English -> translated pieces for one page."""
     common_en = load(I18N / 'en.json')['html']
     common_tr = load(I18N / f'{lang}.json')['html']
-    if page == 'products/':
+    if page == CATALOG:
         en, tr = common_en, common_tr
     else:
-        # Home page: its own texts, plus the shared pieces it contains.
+        # Coffee page: its own texts, plus the shared pieces it contains.
         own_en = load(I18N / 'home' / 'en.json')['html']
         own_tr = load(I18N / 'home' / f'{lang}.json')['html']
         missing = [k for k in own_en if k not in own_tr]
@@ -90,9 +109,10 @@ def build(lang, page, src):
     out = out.replace(f'hreflang="{lang}" lang="{lang}">', f'hreflang="{lang}" lang="{lang}" aria-current="page">')
 
     # Relative links and files move one folder down (el/...), so they gain '../'.
-    # Except the home page's links to its own catalog: el/index.html -> el/products/.
-    out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|data:)([^"]*)"',
-                 lambda m: m.group(0) if not page and m.group(2).startswith('products/')
+    # Except links between the pages of one language: the coffee page's link to its home page (../)
+    # stays inside the language folder.
+    out = re.sub(r'\b(href|src|poster)="(?!https?:|#|/|mailto:|tel:|data:)([^"]*)"',
+                 lambda m: m.group(0) if page == COFFEE and re.fullmatch(r'\.\./(#.*)?', m.group(2))
                  else f'{m.group(1)}="../{m.group(2) if m.group(2) != "./" else ""}"', out)
     # The DXN e-shop is in English and Greek. Languages listed in SHOP_LANGS open their own version.
     if lang in SHOP_LANGS:
@@ -114,7 +134,7 @@ def build(lang, page, src):
 
 def main():
     langs = sys.argv[1:] or LANGS
-    for page, own in [('', I18N / 'home' / 'en.json'), ('products/', I18N / 'en.json')]:
+    for page, own in [(COFFEE, I18N / 'home' / 'en.json'), (CATALOG, I18N / 'en.json')]:
         src = (ROOT / page / 'index.html').read_text(encoding='utf-8')
         en = load(own)['html']
         absent = [k for k, v in en.items() if in_folder(v, page) not in src]
@@ -122,6 +142,10 @@ def main():
             sys.exit(f'{own.relative_to(I18N)} pieces not found in {page}index.html: {", ".join(absent)}')
         for lang in langs:
             build(lang, page, src)
+    # Old catalog address -> home page, so old links and ads still work
+    for lang in [''] + [f'{l}/' for l in langs]:
+        (ROOT / lang / 'products').mkdir(parents=True, exist_ok=True)
+        (ROOT / lang / 'products' / 'index.html').write_text(REDIRECT.format(url=f'{BASE}{lang}'), encoding='utf-8')
 
 
 if __name__ == '__main__':
